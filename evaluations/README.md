@@ -19,3 +19,7 @@ node tests/fixture-checks.mjs
 [Recorded output](fixture-results.json).
 
 Next: run each workflow against a disposable app with seeded defects and clean controls, using independent Claude Code and Codex runs and no-skill baselines. Score actual detection, false positives, evidence, safety and measured execution cost.
+
+## Local application lab
+
+[The local application lab](application-lab.md) was run with a clean and deliberately faulty order service. 28/30 expected outcomes matched; two browser checks were blocked. It is a separate application-level self-test, not an independent agent trial.

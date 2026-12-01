@@ -15,3 +15,15 @@
 7/7 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/api-integration-audit/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Pass. Seeded defect: Detected.
+
+Required response ID absent.
+
+Clean evidence: `{"status":201,"response":{"id":2}}`.
+
+Faulty evidence: `{"status":201,"response":{"created":true}}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

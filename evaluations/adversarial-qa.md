@@ -14,3 +14,15 @@
 6/6 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/adversarial-qa/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Pass. Seeded defect: Detected.
+
+Forbidden state transition accepted.
+
+Clean evidence: `{"forbidden_transition_allowed":false}`.
+
+Faulty evidence: `{"forbidden_transition_allowed":true}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

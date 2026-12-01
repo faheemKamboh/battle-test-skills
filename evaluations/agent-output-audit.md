@@ -15,3 +15,15 @@
 7/7 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/agent-output-audit/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Pass. Seeded defect: Detected.
+
+Simulated agent completion claim lacked evidence; no model was called.
+
+Clean evidence: `{"simulated_agent_output":{"status":"pass","evidence":["local-test-output"]}}`.
+
+Faulty evidence: `{"simulated_agent_output":{"status":"pass","evidence":[]}}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

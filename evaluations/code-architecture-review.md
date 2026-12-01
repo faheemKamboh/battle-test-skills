@@ -14,3 +14,15 @@
 6/6 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/code-architecture-review/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Pass. Seeded defect: Detected.
+
+Web and worker prices diverged.
+
+Clean evidence: `{"web_price":200,"worker_price":200}`.
+
+Faulty evidence: `{"web_price":200,"worker_price":202}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

@@ -15,3 +15,15 @@
 7/7 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/application-security-audit/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Pass. Seeded defect: Detected.
+
+Synthetic tenant isolation check returned 200 rather than 403.
+
+Clean evidence: `{"cross_tenant_status":403}`.
+
+Faulty evidence: `{"cross_tenant_status":200}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

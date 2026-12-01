@@ -15,3 +15,15 @@
 7/7 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/database-integrity-audit/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Pass. Seeded defect: Detected.
+
+SQLite import silently dropped row 3.
+
+Clean evidence: `{"expected_ids":[1,2,3],"actual_ids":[1,2,3]}`.
+
+Faulty evidence: `{"expected_ids":[1,2,3],"actual_ids":[1,2]}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

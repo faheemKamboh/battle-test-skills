@@ -16,3 +16,15 @@
 8/8 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/observability-audit/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Pass. Seeded defect: Detected.
+
+Synthetic error log missing trace identifier.
+
+Clean evidence: `{"error_logs":[{"error":"synthetic","trace_id":"test-1"}]}`.
+
+Faulty evidence: `{"error_logs":[{"error":"synthetic"}]}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

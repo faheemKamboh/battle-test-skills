@@ -16,3 +16,15 @@
 8/8 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/test-quality-debugging/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Pass. Seeded defect: Detected.
+
+Weak test allowed deliberately wrong calculation.
+
+Clean evidence: `{"mutant_survived":false}`.
+
+Faulty evidence: `{"mutant_survived":true}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

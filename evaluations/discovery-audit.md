@@ -14,3 +14,15 @@
 6/6 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/discovery-audit/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Pass. Seeded defect: Detected.
+
+Required refund route returned 404.
+
+Clean evidence: `{"required_route_status":200}`.
+
+Faulty evidence: `{"required_route_status":404}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

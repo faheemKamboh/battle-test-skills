@@ -16,3 +16,15 @@
 8/8 expected outcomes matched. This checks representative decision logic, not full workflow coverage or agent compliance.
 
 [Workflow](../workflows/frontend-ux-audit/SKILL.md) · [Evaluation methodology](README.md)
+
+## Local application lab
+
+Clean control: Blocked. Seeded defect: Blocked.
+
+Both browser runs blocked: Page.goto net::ERR_BLOCKED_BY_ADMINISTRATOR on localhost. Browser launched, but no rendered page was verified.
+
+Clean evidence: `{"error":"Error"}`.
+
+Faulty evidence: `{"error":"Error"}`.
+
+[Lab report and limitations](application-lab.md). One representative author-directed probe, not an independent agent trial or full technique evaluation.

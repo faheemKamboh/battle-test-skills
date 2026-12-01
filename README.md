@@ -30,6 +30,8 @@ To use a skill, copy its directory into the skill directory supported by your ag
 
 Run `node tests/fixture-checks.mjs` with Node.js 18 or later to reproduce the synthetic evidence tests. These tests check sample decision logic; they do not execute an agent or live application. See [evaluation results](evaluations/README.md) and the [evaluation guide](EVALUATION.md).
 
+A second [local application lab](evaluations/application-lab.md) matched 28 of 30 expected outcomes: fourteen clean controls passed, fourteen known seeded faults were detected and two browser checks were blocked. These were author-directed representative probes, not independent agent runs.
+
 Only test systems you own or have permission to test. Never publish private source, customer data, credentials or identifiable application details.
 
 [MIT license](LICENSE) · [References](REFERENCES.md)

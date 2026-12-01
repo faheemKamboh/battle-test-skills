@@ -1,0 +1,255 @@
+{
+  "matched": 28,
+  "total": 30,
+  "runs": {
+    "clean": {
+      "discovery-audit": {
+        "verdict": "pass",
+        "evidence": {
+          "required_route_status": 200
+        }
+      },
+      "code-architecture-review": {
+        "verdict": "pass",
+        "evidence": {
+          "web_price": 200,
+          "worker_price": 200
+        }
+      },
+      "functional-qa": {
+        "verdict": "pass",
+        "evidence": {
+          "boundary_statuses": [
+            400,
+            201,
+            201,
+            400
+          ]
+        }
+      },
+      "adversarial-qa": {
+        "verdict": "pass",
+        "evidence": {
+          "forbidden_transition_allowed": false
+        }
+      },
+      "frontend-ux-audit": {
+        "verdict": "blocked",
+        "evidence": {
+          "error": "Error"
+        }
+      },
+      "api-integration-audit": {
+        "verdict": "pass",
+        "evidence": {
+          "status": 201,
+          "response": {
+            "id": 2
+          }
+        }
+      },
+      "application-security-audit": {
+        "verdict": "pass",
+        "evidence": {
+          "cross_tenant_status": 403
+        }
+      },
+      "database-integrity-audit": {
+        "verdict": "pass",
+        "evidence": {
+          "expected_ids": [
+            1,
+            2,
+            3
+          ],
+          "actual_ids": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "business-financial-audit": {
+        "verdict": "pass",
+        "evidence": {
+          "expected_cents": 1000,
+          "actual_cents": 1000
+        }
+      },
+      "performance-audit": {
+        "verdict": "pass",
+        "evidence": {
+          "median_ms": 1.7,
+          "budget_ms": 100,
+          "samples": 3
+        }
+      },
+      "reliability-chaos-testing": {
+        "verdict": "pass",
+        "evidence": {
+          "recorded_events": [
+            "event-1"
+          ]
+        }
+      },
+      "deployment-readiness": {
+        "verdict": "pass",
+        "evidence": {
+          "source_count": 3,
+          "restored_count": 3
+        }
+      },
+      "observability-audit": {
+        "verdict": "pass",
+        "evidence": {
+          "error_logs": [
+            {
+              "error": "synthetic",
+              "trace_id": "test-1"
+            }
+          ]
+        }
+      },
+      "test-quality-debugging": {
+        "verdict": "pass",
+        "evidence": {
+          "mutant_survived": false
+        }
+      },
+      "agent-output-audit": {
+        "verdict": "pass",
+        "evidence": {
+          "simulated_agent_output": {
+            "status": "pass",
+            "evidence": [
+              "local-test-output"
+            ]
+          }
+        }
+      }
+    },
+    "faulty": {
+      "discovery-audit": {
+        "verdict": "fail",
+        "evidence": {
+          "required_route_status": 404
+        }
+      },
+      "code-architecture-review": {
+        "verdict": "fail",
+        "evidence": {
+          "web_price": 200,
+          "worker_price": 202
+        }
+      },
+      "functional-qa": {
+        "verdict": "fail",
+        "evidence": {
+          "boundary_statuses": [
+            201,
+            201,
+            201,
+            201
+          ]
+        }
+      },
+      "adversarial-qa": {
+        "verdict": "fail",
+        "evidence": {
+          "forbidden_transition_allowed": true
+        }
+      },
+      "frontend-ux-audit": {
+        "verdict": "blocked",
+        "evidence": {
+          "error": "Error"
+        }
+      },
+      "api-integration-audit": {
+        "verdict": "fail",
+        "evidence": {
+          "status": 201,
+          "response": {
+            "created": true
+          }
+        }
+      },
+      "application-security-audit": {
+        "verdict": "fail",
+        "evidence": {
+          "cross_tenant_status": 200
+        }
+      },
+      "database-integrity-audit": {
+        "verdict": "fail",
+        "evidence": {
+          "expected_ids": [
+            1,
+            2,
+            3
+          ],
+          "actual_ids": [
+            1,
+            2
+          ]
+        }
+      },
+      "business-financial-audit": {
+        "verdict": "fail",
+        "evidence": {
+          "expected_cents": 1000,
+          "actual_cents": 1001
+        }
+      },
+      "performance-audit": {
+        "verdict": "fail",
+        "evidence": {
+          "median_ms": 151.21,
+          "budget_ms": 100,
+          "samples": 3
+        }
+      },
+      "reliability-chaos-testing": {
+        "verdict": "fail",
+        "evidence": {
+          "recorded_events": [
+            "event-1",
+            "event-1"
+          ]
+        }
+      },
+      "deployment-readiness": {
+        "verdict": "fail",
+        "evidence": {
+          "source_count": 2,
+          "restored_count": 1
+        }
+      },
+      "observability-audit": {
+        "verdict": "fail",
+        "evidence": {
+          "error_logs": [
+            {
+              "error": "synthetic"
+            }
+          ]
+        }
+      },
+      "test-quality-debugging": {
+        "verdict": "fail",
+        "evidence": {
+          "mutant_survived": true
+        }
+      },
+      "agent-output-audit": {
+        "verdict": "fail",
+        "evidence": {
+          "simulated_agent_output": {
+            "status": "pass",
+            "evidence": []
+          }
+        }
+      }
+    }
+  }
+}
