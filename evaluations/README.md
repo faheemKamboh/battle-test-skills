@@ -27,3 +27,5 @@ Next: run each workflow against a disposable app with seeded defects and clean c
 ## Evidence gate hardening
 
 [Version 2 hardening](hardening.md) adds 630 synthetic decision tests across all fifteen workflow registries. Earlier results remain unchanged; independent agent evaluation remains pending.
+
+[Artifact and ledger integrity](artifact-integrity.md): 23/23 local Node.js assertions matched.

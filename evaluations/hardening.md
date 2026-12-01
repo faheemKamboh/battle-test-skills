@@ -7,3 +7,7 @@ This is an author-directed self-test of the gate, not an independent trial of SK
 [Raw results](hardening-results.json) · [Test source](../tests/hardening-checks.mjs) · [Design contract](../DESIGN.md)
 
 Prior [fixture tests](README.md) and [local application lab](application-lab.md) are preserved. Frontend browser remains blocked in the prior environment. Next evaluation: blinded with/without-skill trials in Claude Code and Codex on unfamiliar applications, with independent scorers, clean controls and seeded defects. Do not relabel these gate checks as agent runs.
+
+## Artifact integrity follow-up
+
+The local Node.js artifact module passed 23/23 real-filesystem and ledger assertions. This is separate from the 630 pure decision tests. See [the artifact integrity report](artifact-integrity.md). Combined CLI execution remains unverified.

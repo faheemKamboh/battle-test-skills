@@ -30,7 +30,7 @@ Copy one workflow directory into the skill directory supported by your agent. Re
 
 ## Evaluation
 
-The evidence-gate self-test matched 630/630 expected decisions. The earlier synthetic decision checks matched 105/105; the earlier local application lab reported 28/30, with two browser checks blocked. These results do not establish independent agent effectiveness. Individual technique trials and blinded Claude Code/Codex trials remain pending.
+The evidence-gate self-test matched 630/630 expected decisions. A separate [artifact and ledger integrity test](evaluations/artifact-integrity.md) matched 23/23 real-filesystem assertions. The earlier synthetic decision checks matched 105/105; the earlier local application lab reported 28/30, with two browser checks blocked. These results do not establish independent agent effectiveness. Individual technique trials and blinded Claude Code/Codex trials remain pending.
 
 * [Hardening results](evaluations/hardening.md)
 * [Prior results](evaluations/README.md)

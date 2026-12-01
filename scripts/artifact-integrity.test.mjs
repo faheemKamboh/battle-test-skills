@@ -1,0 +1,43 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { mkdtempSync, mkdirSync, writeFileSync, symlinkSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { checkArtifacts, checkLedger } from './artifact-integrity.mjs';
+const root = mkdtempSync(join(tmpdir(), 'battle-test-artifacts-'));
+const cases = [];
+const digest = text => 'sha256:' + createHash('sha256').update(text).digest('hex');
+function test(name, actual, expected) { assert.deepEqual(actual, expected, name); cases.push({ name, matched: true }); }
+try {
+  mkdirSync(join(root, 'nested'));
+  writeFileSync(join(root, 'nested', 'run.log'), 'known evidence');
+  writeFileSync(join(root, 'other.log'), 'second evidence');
+  symlinkSync(join(root, 'nested', 'run.log'), join(root, 'link.log'));
+  symlinkSync(join(root, 'nested'), join(root, 'linked-dir'));
+  const record = { id: 'run', artifact: 'nested/run.log', digest: digest('known evidence') };
+  test('real bytes match', checkArtifacts(root, [record]), []);
+  test('missing file', checkArtifacts(root, [{...record,artifact:'missing.log'}]), ['artifact-unavailable:run']);
+  test('tampered bytes', checkArtifacts(root, [{...record,digest:digest('changed')}]), ['artifact-digest-mismatch:run']);
+  test('absolute path', checkArtifacts(root, [{...record,artifact:join(root,'nested/run.log')}]), ['invalid-artifact:run']);
+  test('parent traversal', checkArtifacts(root, [{...record,artifact:'../other.log'}]), ['invalid-artifact:run']);
+  test('dot component', checkArtifacts(root, [{...record,artifact:'nested/./run.log'}]), ['invalid-artifact:run']);
+  test('backslash path', checkArtifacts(root, [{...record,artifact:'nested\\run.log'}]), ['invalid-artifact:run']);
+  test('missing digest', checkArtifacts(root, [{...record,digest:''}]), ['invalid-artifact:run']);
+  test('file symlink', checkArtifacts(root, [{...record,artifact:'link.log'}]), ['artifact-symlink:run']);
+  test('directory symlink', checkArtifacts(root, [{...record,artifact:'linked-dir/run.log'}]), ['artifact-symlink:run']);
+  test('directory instead of file', checkArtifacts(root, [{...record,artifact:'nested'}]), ['artifact-not-regular-file:run']);
+  test('per-file budget', checkArtifacts(root,[record],{maxFileBytes:2}), ['artifact-budget:run']);
+  test('total budget', checkArtifacts(root,[record,{id:'second',artifact:'other.log',digest:digest('second evidence')}],{maxTotalBytes:20}), ['artifact-budget:second']);
+  test('shared artifact consistent hash', checkArtifacts(root,[record,{...record,id:'second'}]), []);
+  test('shared artifact contradictory hash', checkArtifacts(root,[record,{...record,id:'second',digest:digest('other')}]), ['artifact-digest-mismatch:second']);
+  test('invalid root', checkArtifacts(join(root,'no'),[record]), ['invalid-artifact-root']);
+  test('invalid observation collection', checkArtifacts(root,null), ['invalid-artifact-input']);
+  const plan = { checks: [{id:'check',disposition:'required'}] }, report = { results:[{id:'check',target:'run'}],findings:[] };
+  test('complete ledger', checkLedger(plan,report,[record]), []);
+  test('unreported contradictory run', checkLedger(plan,report,[record,{id:'later-failure',outcome:'fail'}]), ['unaccounted-observation:later-failure']);
+  test('unreported blocked run', checkLedger(plan,report,[record,{id:'blocked',outcome:'blocked'}]), ['unaccounted-observation:blocked']);
+  test('excluded result hides observed failure', checkLedger({checks:[{id:'check',disposition:'excluded'}]}, {results:[{id:'check',status:'excluded',target:'run'}],findings:[]}, [record]), ['unaccounted-observation:run']);
+  test('unresolved finding hides extra evidence', checkLedger(plan,{...report,findings:[{status:'suspected',checkId:'check',before:'extra'}]},[record,{id:'extra'}]), ['unaccounted-observation:extra']);
+  test('invalid ledger', checkLedger(null,report,[record]), ['invalid-ledger']);
+  console.log(JSON.stringify({matched:cases.length,total:cases.length,cases},null,2));
+} finally { rmSync(root,{recursive:true,force:true}); }

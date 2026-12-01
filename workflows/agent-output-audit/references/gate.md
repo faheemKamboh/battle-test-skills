@@ -3,10 +3,10 @@
 Run from this skill directory with Node.js 18 or later:
 
 ```sh
-node scripts/check-evidence.mjs assets/scenarios.json approved-plan.json report.json trusted-observations.json
+node scripts/check-evidence.mjs assets/scenarios.json approved-plan.json report.json trusted-observations.json artifact-root
 ```
 
-The scope owner must approve the plan before the investigator starts. Supply it and observation records from a protected runner or independent reviewer. Do not let the agent produce its own trusted observation file and call that verification. Verify artifact SHA-256 digests against actual files, timestamps, identity and revision independently. The script validates metadata and relationships only; a syntactically valid false observation can still fool it. The registry is a baseline, not a complete list of application-specific risks.
+The scope owner must approve the plan before the investigator starts. Supply it and observation records from a protected runner or independent reviewer. Do not let the agent produce its own trusted observation file and call that verification. The CLI also checks every observation is accounted for, opens regular files beneath a protected artifact root, rejects unsafe paths and symlinks, and recomputes SHA-256 with bounded reads. It checks bytes, not provenance or semantic truth; the root and ledger must be protected against investigator writes. Unreported observations block eligibility, including failures and blocked results. Confirm timestamps, identity, revision and semantic results independently. A fabricated but internally consistent artifact can still fool it. The registry is a baseline, not a complete list of application-specific risks.
 
 Use the example files in evals/ to understand the shape. They contain fabricated fixture values, including example.invalid and synthetic digests, and must never be used as actual project evidence. The CLI uses the current clock, so the old fixture will be stale when executed normally. The test runner pins a fixture clock.
 

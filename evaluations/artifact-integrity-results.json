@@ -1,0 +1,98 @@
+{
+  "matched": 23,
+  "total": 23,
+  "cases": [
+    {
+      "name": "real bytes match",
+      "matched": true
+    },
+    {
+      "name": "missing file",
+      "matched": true
+    },
+    {
+      "name": "tampered bytes",
+      "matched": true
+    },
+    {
+      "name": "absolute path",
+      "matched": true
+    },
+    {
+      "name": "parent traversal",
+      "matched": true
+    },
+    {
+      "name": "dot component",
+      "matched": true
+    },
+    {
+      "name": "backslash path",
+      "matched": true
+    },
+    {
+      "name": "missing digest",
+      "matched": true
+    },
+    {
+      "name": "file symlink",
+      "matched": true
+    },
+    {
+      "name": "directory symlink",
+      "matched": true
+    },
+    {
+      "name": "directory instead of file",
+      "matched": true
+    },
+    {
+      "name": "per-file budget",
+      "matched": true
+    },
+    {
+      "name": "total budget",
+      "matched": true
+    },
+    {
+      "name": "shared artifact consistent hash",
+      "matched": true
+    },
+    {
+      "name": "shared artifact contradictory hash",
+      "matched": true
+    },
+    {
+      "name": "invalid root",
+      "matched": true
+    },
+    {
+      "name": "invalid observation collection",
+      "matched": true
+    },
+    {
+      "name": "complete ledger",
+      "matched": true
+    },
+    {
+      "name": "unreported contradictory run",
+      "matched": true
+    },
+    {
+      "name": "unreported blocked run",
+      "matched": true
+    },
+    {
+      "name": "excluded result hides observed failure",
+      "matched": true
+    },
+    {
+      "name": "unresolved finding hides extra evidence",
+      "matched": true
+    },
+    {
+      "name": "invalid ledger",
+      "matched": true
+    }
+  ]
+}
