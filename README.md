@@ -1,25 +1,35 @@
 # Battle Test Skills
 
-A working catalog of techniques for testing software before release. It covers application behavior, code review, security, data integrity, performance, recovery and deployment.
+A practical collection of workflows for reviewing and testing applications before release. Each workflow covers a department of production readiness and can be loaded on its own.
 
-The catalog is intended for developers and teams using coding agents such as Claude Code and Codex. It is also useful as a manual review checklist.
+## Consolidated skills
 
-## Catalog
+| Skill | Catalog entries | Synthetic checks | Independent agent trial |
+| --- | ---: | --- | --- |
+| [Application discovery](workflows/discovery-audit/SKILL.md) | 10 | [6/6](evaluations/discovery-audit.md) | Not run |
+| [Code and architecture review](workflows/code-architecture-review/SKILL.md) | 10 | [6/6](evaluations/code-architecture-review.md) | Not run |
+| [Functional QA](workflows/functional-qa/SKILL.md) | 10 | [6/6](evaluations/functional-qa.md) | Not run |
+| [Adversarial testing](workflows/adversarial-qa/SKILL.md) | 10 | [6/6](evaluations/adversarial-qa.md) | Not run |
+| [Frontend and UX testing](workflows/frontend-ux-audit/SKILL.md) | 10 | [8/8](evaluations/frontend-ux-audit.md) | Not run |
+| [API and integration testing](workflows/api-integration-audit/SKILL.md) | 10 | [7/7](evaluations/api-integration-audit.md) | Not run |
+| [Application security review](workflows/application-security-audit/SKILL.md) | 15 | [7/7](evaluations/application-security-audit.md) | Not run |
+| [Database and migration integrity](workflows/database-integrity-audit/SKILL.md) | 15 | [7/7](evaluations/database-integrity-audit.md) | Not run |
+| [Business and financial integrity](workflows/business-financial-audit/SKILL.md) | 10 | [7/7](evaluations/business-financial-audit.md) | Not run |
+| [Performance and capacity testing](workflows/performance-audit/SKILL.md) | 10 | [7/7](evaluations/performance-audit.md) | Not run |
+| [Reliability and recovery testing](workflows/reliability-chaos-testing/SKILL.md) | 10 | [7/7](evaluations/reliability-chaos-testing.md) | Not run |
+| [Infrastructure and deployment review](workflows/deployment-readiness/SKILL.md) | 10 | [8/8](evaluations/deployment-readiness.md) | Not run |
+| [Observability and operations review](workflows/observability-audit/SKILL.md) | 10 | [8/8](evaluations/observability-audit.md) | Not run |
+| [Test quality and debugging](workflows/test-quality-debugging/SKILL.md) | 10 | [8/8](evaluations/test-quality-debugging.md) | Not run |
+| [AI and coding agent audit](workflows/agent-output-audit/SKILL.md) | 10 | [7/7](evaluations/agent-output-audit.md) | Not run |
 
-There are 160 entries across 15 categories. These are research and evaluation records, not a claim that 160 installable agent skills already exist.
+All 160 [catalog entries](CATALOG.md) are retained and mapped to the fifteen workflows. The standalone SKILL.md files specify when to use them, procedures, tools and a release gate.
 
-[Browse all skills](CATALOG.md) · [Evaluation guide](EVALUATION.md) · [References](REFERENCES.md)
+To use a skill, copy its directory into the skill directory supported by your agent, or read and follow its instructions manually. Start with discovery, then select only the relevant workflows. The linked catalog and evaluation records are optional background.
 
-## Current status
+## Testing
 
-No skill has been evaluated yet. Results will be added to the individual records as work progresses. A successful run on one application does not establish that a skill works in every environment.
+Run `node tests/fixture-checks.mjs` with Node.js 18 or later to reproduce the synthetic evidence tests. These tests check sample decision logic; they do not execute an agent or live application. See [evaluation results](evaluations/README.md) and the [evaluation guide](EVALUATION.md).
 
-## Contributing
+Only test systems you own or have permission to test. Never publish private source, customer data, credentials or identifiable application details.
 
-Start with the relevant skill record. Describe what was tested, which implementation was used and what happened. Include reproducible evidence when it can be shared safely. Negative results are welcome.
-
-Only test systems you own or have permission to test. Never publish customer data, secrets, private source code or identifiable details from a private application. Use synthetic examples and sanitized evidence.
-
-## License
-
-[MIT](LICENSE). External projects retain their own licenses.
+[MIT license](LICENSE) · [References](REFERENCES.md)

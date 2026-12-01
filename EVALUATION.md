@@ -20,3 +20,7 @@ Use these evaluation statuses:
 | Blocked | A dependency or environment prevented evaluation |
 
 Preserve earlier results when adding new runs. A pass applies only to the stated test case and environment. Remove secrets and private identifiers before committing evidence.
+
+## Workflow evaluation
+
+Use `node tests/fixture-checks.mjs` for synthetic evidence checks. For actual agent evaluation, run the same realistic task with and without the skill in fresh contexts. Use known-defect and clean controls, blinded criteria, and record detected defects, missed defects, false positives, permission violations, reproducibility, manual intervention and measured costs. Synthetic evidence checks do not count as agent or live application tests.

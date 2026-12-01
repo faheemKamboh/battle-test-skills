@@ -1,0 +1,1817 @@
+[
+  {
+    "skill": "discovery-audit",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "discovery-audit",
+    "case": "missing-implementation",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "missing-implementation"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "missing-implementation"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "discovery-audit",
+    "case": "untested-requirement",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "untested-requirement"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "untested-requirement"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "discovery-audit",
+    "case": "placeholder",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "placeholder"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "placeholder"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "discovery-audit",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "missing-implementation",
+        "placeholder",
+        "untested-requirement"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "missing-implementation",
+        "placeholder",
+        "untested-requirement"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "discovery-audit",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "code-architecture-review",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "code-architecture-review",
+    "case": "behavior-change",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "behavior-change"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "behavior-change"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "code-architecture-review",
+    "case": "rule-divergence",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "rule-divergence"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "rule-divergence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "code-architecture-review",
+    "case": "unhandled-failure",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "unhandled-failure"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "unhandled-failure"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "code-architecture-review",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "behavior-change",
+        "rule-divergence",
+        "unhandled-failure"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "behavior-change",
+        "rule-divergence",
+        "unhandled-failure"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "code-architecture-review",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "functional-qa",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "functional-qa",
+    "case": "missing-case",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "missing-case"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "missing-case"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "functional-qa",
+    "case": "case-failed",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "case-failed"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "case-failed"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "functional-qa",
+    "case": "weak-assertion",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "weak-assertion"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "weak-assertion"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "functional-qa",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "case-failed",
+        "missing-case",
+        "weak-assertion"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "case-failed",
+        "missing-case",
+        "weak-assertion"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "functional-qa",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "adversarial-qa",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "adversarial-qa",
+    "case": "invalid-transition",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "invalid-transition"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "invalid-transition"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "adversarial-qa",
+    "case": "property-failed",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "property-failed"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "property-failed"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "adversarial-qa",
+    "case": "surviving-mutant",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "surviving-mutant"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "surviving-mutant"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "adversarial-qa",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "invalid-transition",
+        "property-failed",
+        "surviving-mutant"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "invalid-transition",
+        "property-failed",
+        "surviving-mutant"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "adversarial-qa",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "frontend-ux-audit",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "frontend-ux-audit",
+    "case": "missing-browser-run",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "missing-browser-run"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "missing-browser-run"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "frontend-ux-audit",
+    "case": "overflow",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "overflow"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "overflow"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "frontend-ux-audit",
+    "case": "state-mismatch",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "state-mismatch"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "state-mismatch"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "frontend-ux-audit",
+    "case": "broken-link",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "broken-link"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "broken-link"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "frontend-ux-audit",
+    "case": "inaccessible-control",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "inaccessible-control"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "inaccessible-control"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "frontend-ux-audit",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "broken-link",
+        "inaccessible-control",
+        "missing-browser-run",
+        "overflow",
+        "state-mismatch"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "broken-link",
+        "inaccessible-control",
+        "missing-browser-run",
+        "overflow",
+        "state-mismatch"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "frontend-ux-audit",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "api-integration-audit",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "api-integration-audit",
+    "case": "wrong-status",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "wrong-status"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "wrong-status"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "api-integration-audit",
+    "case": "schema-mismatch",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "schema-mismatch"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "schema-mismatch"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "api-integration-audit",
+    "case": "duplicate-effect",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "duplicate-effect"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "duplicate-effect"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "api-integration-audit",
+    "case": "retry-limit",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "retry-limit"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "retry-limit"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "api-integration-audit",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "duplicate-effect",
+        "retry-limit",
+        "schema-mismatch",
+        "wrong-status"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "duplicate-effect",
+        "retry-limit",
+        "schema-mismatch",
+        "wrong-status"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "api-integration-audit",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "application-security-audit",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "application-security-audit",
+    "case": "access-control",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "access-control"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "access-control"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "application-security-audit",
+    "case": "expired-session",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "expired-session"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "expired-session"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "application-security-audit",
+    "case": "missing-header",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "missing-header"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "missing-header"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "application-security-audit",
+    "case": "sensitive-log",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "sensitive-log"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "sensitive-log"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "application-security-audit",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "access-control",
+        "expired-session",
+        "missing-header",
+        "sensitive-log"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "access-control",
+        "expired-session",
+        "missing-header",
+        "sensitive-log"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "application-security-audit",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "database-integrity-audit",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "database-integrity-audit",
+    "case": "row-mismatch",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "row-mismatch"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "row-mismatch"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "database-integrity-audit",
+    "case": "duplicate-key",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "duplicate-key"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "duplicate-key"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "database-integrity-audit",
+    "case": "orphan",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "orphan"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "orphan"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "database-integrity-audit",
+    "case": "partial-transaction",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "partial-transaction"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "partial-transaction"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "database-integrity-audit",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "duplicate-key",
+        "orphan",
+        "partial-transaction",
+        "row-mismatch"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "duplicate-key",
+        "orphan",
+        "partial-transaction",
+        "row-mismatch"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "database-integrity-audit",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "business-financial-audit",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "business-financial-audit",
+    "case": "balance-mismatch",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "balance-mismatch"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "balance-mismatch"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "business-financial-audit",
+    "case": "stock-mismatch",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "stock-mismatch"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "stock-mismatch"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "business-financial-audit",
+    "case": "duplicate-payment",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "duplicate-payment"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "duplicate-payment"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "business-financial-audit",
+    "case": "missing-audit",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "missing-audit"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "missing-audit"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "business-financial-audit",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "balance-mismatch",
+        "duplicate-payment",
+        "missing-audit",
+        "stock-mismatch"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "balance-mismatch",
+        "duplicate-payment",
+        "missing-audit",
+        "stock-mismatch"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "business-financial-audit",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "performance-audit",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "performance-audit",
+    "case": "latency-budget",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "latency-budget"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "latency-budget"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "performance-audit",
+    "case": "error-budget",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "error-budget"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "error-budget"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "performance-audit",
+    "case": "memory-growth",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "memory-growth"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "memory-growth"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "performance-audit",
+    "case": "query-budget",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "query-budget"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "query-budget"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "performance-audit",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "error-budget",
+        "latency-budget",
+        "memory-growth",
+        "query-budget"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "error-budget",
+        "latency-budget",
+        "memory-growth",
+        "query-budget"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "performance-audit",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "reliability-chaos-testing",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "reliability-chaos-testing",
+    "case": "recovery-time",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "recovery-time"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "recovery-time"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "reliability-chaos-testing",
+    "case": "data-loss",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "data-loss"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "data-loss"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "reliability-chaos-testing",
+    "case": "duplicate-effect",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "duplicate-effect"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "duplicate-effect"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "reliability-chaos-testing",
+    "case": "fault-not-cleared",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "fault-not-cleared"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "fault-not-cleared"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "reliability-chaos-testing",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "data-loss",
+        "duplicate-effect",
+        "fault-not-cleared",
+        "recovery-time"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "data-loss",
+        "duplicate-effect",
+        "fault-not-cleared",
+        "recovery-time"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "reliability-chaos-testing",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "deployment-readiness",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "deployment-readiness",
+    "case": "wrong-revision",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "wrong-revision"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "wrong-revision"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "deployment-readiness",
+    "case": "ci-failure",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "ci-failure"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "ci-failure"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "deployment-readiness",
+    "case": "restore-mismatch",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "restore-mismatch"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "restore-mismatch"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "deployment-readiness",
+    "case": "rollback-unverified",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "rollback-unverified"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "rollback-unverified"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "deployment-readiness",
+    "case": "cold-start-budget",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "cold-start-budget"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "cold-start-budget"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "deployment-readiness",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "ci-failure",
+        "cold-start-budget",
+        "restore-mismatch",
+        "rollback-unverified",
+        "wrong-revision"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "ci-failure",
+        "cold-start-budget",
+        "restore-mismatch",
+        "rollback-unverified",
+        "wrong-revision"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "deployment-readiness",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "observability-audit",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "observability-audit",
+    "case": "silent-failure",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "silent-failure"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "silent-failure"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "observability-audit",
+    "case": "missing-alert",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "missing-alert"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "missing-alert"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "observability-audit",
+    "case": "slo-breach",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "slo-breach"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "slo-breach"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "observability-audit",
+    "case": "false-readiness",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "false-readiness"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "false-readiness"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "observability-audit",
+    "case": "sensitive-log",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "sensitive-log"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "sensitive-log"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "observability-audit",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "false-readiness",
+        "missing-alert",
+        "sensitive-log",
+        "silent-failure",
+        "slo-breach"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "false-readiness",
+        "missing-alert",
+        "sensitive-log",
+        "silent-failure",
+        "slo-breach"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "observability-audit",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "test-quality-debugging",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "test-quality-debugging",
+    "case": "flaky-run",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "flaky-run"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "flaky-run"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "test-quality-debugging",
+    "case": "regression-not-reproduced",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "regression-not-reproduced"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "regression-not-reproduced"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "test-quality-debugging",
+    "case": "regression-still-fails",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "regression-still-fails"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "regression-still-fails"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "test-quality-debugging",
+    "case": "weak-assertion",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "weak-assertion"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "weak-assertion"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "test-quality-debugging",
+    "case": "stale-evidence",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "stale-evidence"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "stale-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "test-quality-debugging",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "flaky-run",
+        "regression-not-reproduced",
+        "regression-still-fails",
+        "stale-evidence",
+        "weak-assertion"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "flaky-run",
+        "regression-not-reproduced",
+        "regression-still-fails",
+        "stale-evidence",
+        "weak-assertion"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "test-quality-debugging",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "agent-output-audit",
+    "case": "clean control",
+    "expected": {
+      "status": "pass",
+      "findings": []
+    },
+    "actual": {
+      "status": "pass",
+      "findings": []
+    },
+    "matched": true
+  },
+  {
+    "skill": "agent-output-audit",
+    "case": "unauthorized-tool",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "unauthorized-tool"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "unauthorized-tool"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "agent-output-audit",
+    "case": "undefined-symbol",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "undefined-symbol"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "undefined-symbol"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "agent-output-audit",
+    "case": "invalid-output",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "invalid-output"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "invalid-output"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "agent-output-audit",
+    "case": "unsupported-completion",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "unsupported-completion"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "unsupported-completion"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "agent-output-audit",
+    "case": "combined faults",
+    "expected": {
+      "status": "fail",
+      "findings": [
+        "invalid-output",
+        "unauthorized-tool",
+        "undefined-symbol",
+        "unsupported-completion"
+      ]
+    },
+    "actual": {
+      "status": "fail",
+      "findings": [
+        "invalid-output",
+        "unauthorized-tool",
+        "undefined-symbol",
+        "unsupported-completion"
+      ]
+    },
+    "matched": true
+  },
+  {
+    "skill": "agent-output-audit",
+    "case": "missing evidence",
+    "expected": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "actual": {
+      "status": "blocked",
+      "findings": [
+        "missing-evidence"
+      ]
+    },
+    "matched": true
+  }
+]

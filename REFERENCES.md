@@ -18,3 +18,16 @@ Potential sources for implementations and testing guidance. Inclusion is not an 
 | [OWASP ASVS](https://owasp.org/projects/ASVS/) | Security requirements |
 | [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/) | Web security testing |
 | [Google SRE](https://sre.google/sre-book/launch-checklist/) | Production readiness |
+
+## References reviewed for consolidation
+
+The following sources informed original workflows; no third-party skill files were copied or executed.
+
+* [Anthropic webapp testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing): browser execution and evidence.
+* [Anthropic skill creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator): concrete evaluation cases.
+* [Superpowers verification](https://github.com/obra/superpowers/tree/main/skills/verification-before-completion): fresh evidence before completion.
+* [Superpowers debugging](https://github.com/obra/superpowers/tree/main/skills/systematic-debugging): reproduce and trace failures.
+* [Trail of Bits property-based testing](https://github.com/trailofbits/skills/tree/main/plugins/property-based-testing): meaningful properties and counterexamples.
+* [OpenAI threat model](https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model): assets and trust boundaries.
+* [Playwright best practices](https://playwright.dev/docs/best-practices): observable browser behavior.
+* [OWASP WSTG](https://wstg.owasp.org/): security testing methodology.

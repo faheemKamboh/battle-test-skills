@@ -1,6 +1,6 @@
 # Skill catalog
 
-Each entry links to its own evaluation record. All entries start as not tested.
+Each entry links to its own evaluation record. Each entry maps to a consolidated workflow. Individual agent evaluations remain pending.
 
 ## Discovery and scope
 
