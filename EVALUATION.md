@@ -1,0 +1,22 @@
+# Evaluating a skill
+
+Choose one skill from the catalog. If an existing implementation is available, record its repository, path, revision and license. Review its instructions and scripts before granting access to tools or source code. If no suitable implementation exists, record that fact before drafting one.
+
+Use an isolated test environment and synthetic data. Define the expected behavior, establish a baseline where practical, and run the skill against a reproducible case. Record actual findings, including missed defects, false positives, execution failures and any manual intervention.
+
+## Recording a run
+
+In the skill record, add the date, implementation revision, agent and model version, test environment, task, expected and actual results, and links to shareable evidence. Record cost, elapsed time and token use when measured. Do not estimate missing measurements or label a proposed test as a completed run.
+
+Use these evaluation statuses:
+
+| Status | Meaning |
+| --- | --- |
+| Not tested | No completed evaluation |
+| In progress | Evaluation underway |
+| Passed | Meets the documented acceptance criteria for this run |
+| Partial | Some criteria met, others not |
+| Failed | Did not meet the documented criteria |
+| Blocked | A dependency or environment prevented evaluation |
+
+Preserve earlier results when adding new runs. A pass applies only to the stated test case and environment. Remove secrets and private identifiers before committing evidence.
