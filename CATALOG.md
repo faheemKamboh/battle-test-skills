@@ -1,6 +1,6 @@
 # Skill catalog
 
-Each entry links to its own evaluation record. Each entry maps to a consolidated workflow. Individual agent evaluations remain pending.
+Each entry links to its own evaluation record. Each entry has a failure hypothesis, defensive probe, evidence requirement and link to its consolidated workflow. Individual agent evaluations remain pending.
 
 ## Discovery and scope
 

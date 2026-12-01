@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "observability-audit",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "logging-audit",
+      "status": "pass",
+      "clean": "logging-audit.clean",
+      "fault": "logging-audit.fault",
+      "target": "logging-audit.target",
+      "verify": "logging-audit.verify"
+    },
+    {
+      "id": "error-monitoring-verification",
+      "status": "pass",
+      "clean": "error-monitoring-verification.clean",
+      "fault": "error-monitoring-verification.fault",
+      "target": "error-monitoring-verification.target",
+      "verify": "error-monitoring-verification.verify"
+    },
+    {
+      "id": "health-check-testing",
+      "status": "pass",
+      "clean": "health-check-testing.clean",
+      "fault": "health-check-testing.fault",
+      "target": "health-check-testing.target",
+      "verify": "health-check-testing.verify"
+    },
+    {
+      "id": "alert-testing",
+      "status": "pass",
+      "clean": "alert-testing.clean",
+      "fault": "alert-testing.fault",
+      "target": "alert-testing.target",
+      "verify": "alert-testing.verify"
+    },
+    {
+      "id": "metrics-audit",
+      "status": "pass",
+      "clean": "metrics-audit.clean",
+      "fault": "metrics-audit.fault",
+      "target": "metrics-audit.target",
+      "verify": "metrics-audit.verify"
+    },
+    {
+      "id": "distributed-tracing-review",
+      "status": "pass",
+      "clean": "distributed-tracing-review.clean",
+      "fault": "distributed-tracing-review.fault",
+      "target": "distributed-tracing-review.target",
+      "verify": "distributed-tracing-review.verify"
+    },
+    {
+      "id": "incident-response-simulation",
+      "status": "pass",
+      "clean": "incident-response-simulation.clean",
+      "fault": "incident-response-simulation.fault",
+      "target": "incident-response-simulation.target",
+      "verify": "incident-response-simulation.verify"
+    },
+    {
+      "id": "silent-failure-detection",
+      "status": "pass",
+      "clean": "silent-failure-detection.clean",
+      "fault": "silent-failure-detection.fault",
+      "target": "silent-failure-detection.target",
+      "verify": "silent-failure-detection.verify"
+    },
+    {
+      "id": "slo-verification",
+      "status": "pass",
+      "clean": "slo-verification.clean",
+      "fault": "slo-verification.fault",
+      "target": "slo-verification.target",
+      "verify": "slo-verification.verify"
+    },
+    {
+      "id": "operational-cost-audit",
+      "status": "pass",
+      "clean": "operational-cost-audit.clean",
+      "fault": "operational-cost-audit.fault",
+      "target": "operational-cost-audit.target",
+      "verify": "operational-cost-audit.verify"
+    }
+  ],
+  "findings": []
+}

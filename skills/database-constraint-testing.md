@@ -4,18 +4,18 @@ Check database-enforced invariants.
 
 Category: Database and integrity
 
-## Review
+## Consolidated implementation
 
-Retained in [Database and migration integrity](../workflows/database-integrity-audit/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Database and migration integrity](../workflows/database-integrity-audit/SKILL.md) · [Standards](../workflows/database-integrity-audit/references/standards.md) · [Scenario matrix](../workflows/database-integrity-audit/references/scenarios.md)
 
-## Implementation
+Failure to challenge: App-only validation fails under concurrent writes.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Exercise database-level uniqueness, checks and nullability through separate test connections.
+
+Evidence: Constraint and actual write outcomes.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/database-integrity-audit.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/database-integrity-audit.md) · [Hardening results](../workflows/database-integrity-audit/RESULTS.md)

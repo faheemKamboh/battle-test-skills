@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "functional-qa",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "unit-testing",
+      "status": "pass",
+      "clean": "unit-testing.clean",
+      "fault": "unit-testing.fault",
+      "target": "unit-testing.target",
+      "verify": "unit-testing.verify"
+    },
+    {
+      "id": "integration-testing",
+      "status": "pass",
+      "clean": "integration-testing.clean",
+      "fault": "integration-testing.fault",
+      "target": "integration-testing.target",
+      "verify": "integration-testing.verify"
+    },
+    {
+      "id": "end-to-end-testing",
+      "status": "pass",
+      "clean": "end-to-end-testing.clean",
+      "fault": "end-to-end-testing.fault",
+      "target": "end-to-end-testing.target",
+      "verify": "end-to-end-testing.verify"
+    },
+    {
+      "id": "regression-testing",
+      "status": "pass",
+      "clean": "regression-testing.clean",
+      "fault": "regression-testing.fault",
+      "target": "regression-testing.target",
+      "verify": "regression-testing.verify"
+    },
+    {
+      "id": "smoke-testing",
+      "status": "pass",
+      "clean": "smoke-testing.clean",
+      "fault": "smoke-testing.fault",
+      "target": "smoke-testing.target",
+      "verify": "smoke-testing.verify"
+    },
+    {
+      "id": "acceptance-testing",
+      "status": "pass",
+      "clean": "acceptance-testing.clean",
+      "fault": "acceptance-testing.fault",
+      "target": "acceptance-testing.target",
+      "verify": "acceptance-testing.verify"
+    },
+    {
+      "id": "negative-testing",
+      "status": "pass",
+      "clean": "negative-testing.clean",
+      "fault": "negative-testing.fault",
+      "target": "negative-testing.target",
+      "verify": "negative-testing.verify"
+    },
+    {
+      "id": "boundary-value-testing",
+      "status": "pass",
+      "clean": "boundary-value-testing.clean",
+      "fault": "boundary-value-testing.fault",
+      "target": "boundary-value-testing.target",
+      "verify": "boundary-value-testing.verify"
+    },
+    {
+      "id": "equivalence-partitioning",
+      "status": "pass",
+      "clean": "equivalence-partitioning.clean",
+      "fault": "equivalence-partitioning.fault",
+      "target": "equivalence-partitioning.target",
+      "verify": "equivalence-partitioning.verify"
+    },
+    {
+      "id": "pairwise-testing",
+      "status": "pass",
+      "clean": "pairwise-testing.clean",
+      "fault": "pairwise-testing.fault",
+      "target": "pairwise-testing.target",
+      "verify": "pairwise-testing.verify"
+    }
+  ],
+  "findings": []
+}

@@ -1,0 +1,72 @@
+{
+  "skill": "reliability-chaos-testing",
+  "version": "2.0.0",
+  "sources": [
+    "CHAOS",
+    "SRE-LAUNCH",
+    "GITHUB-INCIDENT",
+    "AWS-INCIDENT"
+  ],
+  "scenarios": [
+    {
+      "id": "chaos-engineering",
+      "failure": "Experiment lacks steady-state baseline",
+      "probe": "Measure normal state and define bounded fault, abort and cleanup before injecting",
+      "evidence": "Hypothesis and before/during/after metrics"
+    },
+    {
+      "id": "network-failure-testing",
+      "failure": "Intermittent network causes ambiguous commit",
+      "probe": "Simulate bounded delay/disconnect in isolated service and check retry/consistency",
+      "evidence": "Fault timeline and state"
+    },
+    {
+      "id": "database-outage-testing",
+      "failure": "Database outage yields false success",
+      "probe": "Temporarily isolate disposable DB; verify readiness, error behavior and recovery",
+      "evidence": "Observed responses and state"
+    },
+    {
+      "id": "resource-exhaustion-testing",
+      "failure": "Resource pressure causes cascading failure",
+      "probe": "Apply capped isolated CPU/memory/disk pressure; stop at threshold and recover",
+      "evidence": "Resource limits and recovery"
+    },
+    {
+      "id": "service-crash-recovery",
+      "failure": "Crash between steps leaves partially applied work",
+      "probe": "Restart disposable process at controlled checkpoint and verify persisted state",
+      "evidence": "Checkpoint, restart and state"
+    },
+    {
+      "id": "dependency-outage-testing",
+      "failure": "Dependency outage triggers cascading retries",
+      "probe": "Simulate unavailable or degraded sandbox dependency and verify bounded fallback",
+      "evidence": "Retry counts and user-visible outcome"
+    },
+    {
+      "id": "timeout-testing",
+      "failure": "Timeout does not cancel downstream work",
+      "probe": "Check deadline propagation, cancellation and eventual effects",
+      "evidence": "Timing and downstream state"
+    },
+    {
+      "id": "background-job-reliability",
+      "failure": "Job retry duplicates effect or loses work",
+      "probe": "Use repeated delivery, interrupted job and retry exhaustion in isolated queue",
+      "evidence": "Job IDs, attempts and durable state"
+    },
+    {
+      "id": "graceful-degradation-testing",
+      "failure": "Fallback returns misleading stale data",
+      "probe": "Verify allowed degradation, freshness indication and restoration",
+      "evidence": "User-visible behavior and source freshness"
+    },
+    {
+      "id": "disaster-recovery-testing",
+      "failure": "Recovery plan has never been exercised",
+      "probe": "Restore into isolation, measure RTO/RPO against approved objectives and reconcile data",
+      "evidence": "Recovery timeline and restored records"
+    }
+  ]
+}

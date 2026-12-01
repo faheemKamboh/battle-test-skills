@@ -1,0 +1,156 @@
+{
+  "id": "plan-1",
+  "skill": "frontend-ux-audit",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "WCAG22",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "WAI-TOOLS",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "ISO25010",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "browser-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Browser unavailable or only DOM source inspected",
+      "expected": "Browser/version and trace or explicit block",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "cross-browser-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Browser-specific API breaks a journey",
+      "expected": "Per-browser results",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "responsive-design-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Small viewport hides controls",
+      "expected": "Viewport screenshots and interaction evidence",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "visual-regression-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Visual diff approves broken baseline",
+      "expected": "Baseline revision and diff",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "accessibility-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Keyboard trap or unlabeled control",
+      "expected": "WCAG criterion and manual/automated results",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "form-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Double submit or server error loses data",
+      "expected": "Form trace and persisted effects",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "navigation-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Deep link or back navigation loses context",
+      "expected": "Navigation trace",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "frontend-state-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Optimistic UI claims success after failure",
+      "expected": "UI and API state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "usability-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Usability review relies on aesthetic preference",
+      "expected": "Task observations and specific friction",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "localization-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "WCAG22"
+      ],
+      "requirement": "Locale changes amount or date meaning",
+      "expected": "Locale matrix and actual values",
+      "method": "synthetic fixture"
+    }
+  ]
+}

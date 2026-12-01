@@ -1,0 +1,131 @@
+{
+  "planId": "plan-1",
+  "skill": "application-security-audit",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "threat-modeling",
+      "status": "pass",
+      "clean": "threat-modeling.clean",
+      "fault": "threat-modeling.fault",
+      "target": "threat-modeling.target",
+      "verify": "threat-modeling.verify"
+    },
+    {
+      "id": "owasp-security-audit",
+      "status": "pass",
+      "clean": "owasp-security-audit.clean",
+      "fault": "owasp-security-audit.fault",
+      "target": "owasp-security-audit.target",
+      "verify": "owasp-security-audit.verify"
+    },
+    {
+      "id": "static-security-analysis",
+      "status": "pass",
+      "clean": "static-security-analysis.clean",
+      "fault": "static-security-analysis.fault",
+      "target": "static-security-analysis.target",
+      "verify": "static-security-analysis.verify"
+    },
+    {
+      "id": "dynamic-security-testing",
+      "status": "pass",
+      "clean": "dynamic-security-testing.clean",
+      "fault": "dynamic-security-testing.fault",
+      "target": "dynamic-security-testing.target",
+      "verify": "dynamic-security-testing.verify"
+    },
+    {
+      "id": "authentication-testing",
+      "status": "pass",
+      "clean": "authentication-testing.clean",
+      "fault": "authentication-testing.fault",
+      "target": "authentication-testing.target",
+      "verify": "authentication-testing.verify"
+    },
+    {
+      "id": "authorization-testing",
+      "status": "pass",
+      "clean": "authorization-testing.clean",
+      "fault": "authorization-testing.fault",
+      "target": "authorization-testing.target",
+      "verify": "authorization-testing.verify"
+    },
+    {
+      "id": "privilege-escalation-testing",
+      "status": "pass",
+      "clean": "privilege-escalation-testing.clean",
+      "fault": "privilege-escalation-testing.fault",
+      "target": "privilege-escalation-testing.target",
+      "verify": "privilege-escalation-testing.verify"
+    },
+    {
+      "id": "tenant-isolation-testing",
+      "status": "pass",
+      "clean": "tenant-isolation-testing.clean",
+      "fault": "tenant-isolation-testing.fault",
+      "target": "tenant-isolation-testing.target",
+      "verify": "tenant-isolation-testing.verify"
+    },
+    {
+      "id": "injection-testing",
+      "status": "pass",
+      "clean": "injection-testing.clean",
+      "fault": "injection-testing.fault",
+      "target": "injection-testing.target",
+      "verify": "injection-testing.verify"
+    },
+    {
+      "id": "session-security-testing",
+      "status": "pass",
+      "clean": "session-security-testing.clean",
+      "fault": "session-security-testing.fault",
+      "target": "session-security-testing.target",
+      "verify": "session-security-testing.verify"
+    },
+    {
+      "id": "file-upload-security",
+      "status": "pass",
+      "clean": "file-upload-security.clean",
+      "fault": "file-upload-security.fault",
+      "target": "file-upload-security.target",
+      "verify": "file-upload-security.verify"
+    },
+    {
+      "id": "secret-scanning",
+      "status": "pass",
+      "clean": "secret-scanning.clean",
+      "fault": "secret-scanning.fault",
+      "target": "secret-scanning.target",
+      "verify": "secret-scanning.verify"
+    },
+    {
+      "id": "dependency-vulnerability-scanning",
+      "status": "pass",
+      "clean": "dependency-vulnerability-scanning.clean",
+      "fault": "dependency-vulnerability-scanning.fault",
+      "target": "dependency-vulnerability-scanning.target",
+      "verify": "dependency-vulnerability-scanning.verify"
+    },
+    {
+      "id": "security-header-audit",
+      "status": "pass",
+      "clean": "security-header-audit.clean",
+      "fault": "security-header-audit.fault",
+      "target": "security-header-audit.target",
+      "verify": "security-header-audit.verify"
+    },
+    {
+      "id": "data-privacy-audit",
+      "status": "pass",
+      "clean": "data-privacy-audit.clean",
+      "fault": "data-privacy-audit.fault",
+      "target": "data-privacy-audit.target",
+      "verify": "data-privacy-audit.verify"
+    }
+  ],
+  "findings": []
+}

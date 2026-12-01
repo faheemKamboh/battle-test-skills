@@ -4,18 +4,18 @@ Assess readability, ownership and ease of change.
 
 Category: Code quality and architecture
 
-## Review
+## Consolidated implementation
 
-Retained in [Code and architecture review](../workflows/code-architecture-review/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Code and architecture review](../workflows/code-architecture-review/SKILL.md) · [Standards](../workflows/code-architecture-review/references/standards.md) · [Scenario matrix](../workflows/code-architecture-review/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Maintainability claim is subjective.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Identify repeated change cost, ownership gaps and tests; quantify when possible.
+
+Evidence: Concrete examples and limitations.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/code-architecture-review.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/code-architecture-review.md) · [Hardening results](../workflows/code-architecture-review/RESULTS.md)

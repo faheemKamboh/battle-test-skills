@@ -1,0 +1,156 @@
+{
+  "id": "plan-1",
+  "skill": "test-quality-debugging",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "ISO29119",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "NIST-VERIFY",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "GOOGLE-REVIEW",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "test-coverage-analysis",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Coverage percentage hides untested critical behavior",
+      "expected": "Traceability and coverage gaps",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "test-quality-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Assertion passes without observing intended effect",
+      "expected": "Mutation or negative control",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "flaky-test-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Intermittent pass hides flakiness",
+      "expected": "Run matrix and seed",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "test-suite-optimization",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Optimization removes useful test coverage",
+      "expected": "Runtime and equivalent evidence",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "test-data-generation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Fixture data unrealistic or leaks private information",
+      "expected": "Fixture provenance and coverage",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "test-isolation-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Shared mutable state contaminates tests",
+      "expected": "Order-dependent reproduction",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "mock-abuse-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Mock substitutes behavior under test",
+      "expected": "Real vs mocked result",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "systematic-debugging",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Fix targets symptom not cause",
+      "expected": "Trace and falsified alternatives",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "regression-test-generation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Regression added after fix never fails on original",
+      "expected": "Red/green outputs",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "verification-before-completion",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Completion claim uses stale or partial suite output",
+      "expected": "Run IDs, commands and exit statuses",
+      "method": "synthetic fixture"
+    }
+  ]
+}

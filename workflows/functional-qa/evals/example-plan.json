@@ -1,0 +1,156 @@
+{
+  "id": "plan-1",
+  "skill": "functional-qa",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "ISO29119",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "NIST-VERIFY",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "NIST-COMB",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "unit-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Unit test passes while rule is wrong",
+      "expected": "Actual assertions and results",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "integration-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Mocks bypass integration contract",
+      "expected": "Integration execution and observed state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "end-to-end-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "End-to-end success ignores persistence",
+      "expected": "Journey trace and persisted outcome",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "regression-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Regression test never reproduces defect",
+      "expected": "Red-before and green-after logs",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "smoke-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Smoke test proves only homepage",
+      "expected": "Critical smoke results",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "acceptance-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Acceptance criteria inferred from buggy implementation",
+      "expected": "Approved source and case outcomes",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "negative-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Invalid inputs still modify state",
+      "expected": "Response and before/after state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "boundary-value-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Off-by-one at range boundary",
+      "expected": "Boundary matrix and results",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "equivalence-partitioning",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Equivalence classes miss representation variants",
+      "expected": "Partitions and representative outcomes",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "pairwise-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO29119"
+      ],
+      "requirement": "Pairwise matrix ignores forbidden combinations",
+      "expected": "Coverage and explicit exclusions",
+      "method": "synthetic fixture"
+    }
+  ]
+}

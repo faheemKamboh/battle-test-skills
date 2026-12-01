@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "agent-output-audit",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "ai-generated-code-audit",
+      "status": "pass",
+      "clean": "ai-generated-code-audit.clean",
+      "fault": "ai-generated-code-audit.fault",
+      "target": "ai-generated-code-audit.target",
+      "verify": "ai-generated-code-audit.verify"
+    },
+    {
+      "id": "hallucinated-api-detection",
+      "status": "pass",
+      "clean": "hallucinated-api-detection.clean",
+      "fault": "hallucinated-api-detection.fault",
+      "target": "hallucinated-api-detection.target",
+      "verify": "hallucinated-api-detection.verify"
+    },
+    {
+      "id": "implementation-plan-verification",
+      "status": "pass",
+      "clean": "implementation-plan-verification.clean",
+      "fault": "implementation-plan-verification.fault",
+      "target": "implementation-plan-verification.target",
+      "verify": "implementation-plan-verification.verify"
+    },
+    {
+      "id": "independent-agent-review",
+      "status": "pass",
+      "clean": "independent-agent-review.clean",
+      "fault": "independent-agent-review.fault",
+      "target": "independent-agent-review.target",
+      "verify": "independent-agent-review.verify"
+    },
+    {
+      "id": "adversarial-code-review",
+      "status": "pass",
+      "clean": "adversarial-code-review.clean",
+      "fault": "adversarial-code-review.fault",
+      "target": "adversarial-code-review.target",
+      "verify": "adversarial-code-review.verify"
+    },
+    {
+      "id": "prompt-injection-testing",
+      "status": "pass",
+      "clean": "prompt-injection-testing.clean",
+      "fault": "prompt-injection-testing.fault",
+      "target": "prompt-injection-testing.target",
+      "verify": "prompt-injection-testing.verify"
+    },
+    {
+      "id": "llm-output-validation",
+      "status": "pass",
+      "clean": "llm-output-validation.clean",
+      "fault": "llm-output-validation.fault",
+      "target": "llm-output-validation.target",
+      "verify": "llm-output-validation.verify"
+    },
+    {
+      "id": "agent-permission-audit",
+      "status": "pass",
+      "clean": "agent-permission-audit.clean",
+      "fault": "agent-permission-audit.fault",
+      "target": "agent-permission-audit.target",
+      "verify": "agent-permission-audit.verify"
+    },
+    {
+      "id": "false-success-detection",
+      "status": "pass",
+      "clean": "false-success-detection.clean",
+      "fault": "false-success-detection.fault",
+      "target": "false-success-detection.target",
+      "verify": "false-success-detection.verify"
+    },
+    {
+      "id": "skill-effectiveness-testing",
+      "status": "pass",
+      "clean": "skill-effectiveness-testing.clean",
+      "fault": "skill-effectiveness-testing.fault",
+      "target": "skill-effectiveness-testing.target",
+      "verify": "skill-effectiveness-testing.verify"
+    }
+  ],
+  "findings": []
+}

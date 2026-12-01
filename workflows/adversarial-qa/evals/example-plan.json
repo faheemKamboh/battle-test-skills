@@ -1,0 +1,156 @@
+{
+  "id": "plan-1",
+  "skill": "adversarial-qa",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "NIST-VERIFY",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "NIST-COMB",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "CHAOS",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "exploratory-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Exploration repeats scripted happy paths",
+      "expected": "Novel cases and state trace",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "monkey-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Random action sequence corrupts state",
+      "expected": "Seed, minimized sequence, state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "fuzz-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Malformed values crash or hang parser",
+      "expected": "Corpus, seed, minimized counterexample",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "property-based-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Property holds vacuously",
+      "expected": "Generator statistics and negative control",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "mutation-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Mutation suite reports success despite survivors",
+      "expected": "Mutant report with denominator",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "differential-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Old/new implementation agree because both wrong",
+      "expected": "Reference outputs and discrepancies",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "metamorphic-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Metamorphic relationship is unjustified",
+      "expected": "Property rationale and observed pair",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "state-machine-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Forbidden state reachable through sequence",
+      "expected": "State trace and invariant",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "adversarial-user-simulation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Abusive but authorized use bypasses business limits",
+      "expected": "Role, sequence and actual state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "combinatorial-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "NIST-VERIFY"
+      ],
+      "requirement": "Pairwise misses higher-order interaction",
+      "expected": "Combination coverage and reproduction",
+      "method": "synthetic fixture"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "skill": "performance-audit",
+  "version": "2.0.0",
+  "sources": [
+    "SRE-LAUNCH",
+    "SRE-MON",
+    "CLOUDFLARE"
+  ],
+  "scenarios": [
+    {
+      "id": "performance-profiling",
+      "failure": "Profiler reports hot code but misses wait time",
+      "probe": "Profile representative end-to-end request and distinguish CPU, I/O, locks and queue wait",
+      "evidence": "Profile and workload"
+    },
+    {
+      "id": "load-testing",
+      "failure": "Load test uses unrealistic traffic",
+      "probe": "Run agreed workload mix with realistic distributions, duration and data size",
+      "evidence": "Load configuration and latency/error/throughput"
+    },
+    {
+      "id": "stress-testing",
+      "failure": "Stress test damages shared environment",
+      "probe": "Use isolated target, gradual bounded ramp and stop conditions; capture saturation and recovery",
+      "evidence": "Ramp, limits and outcome"
+    },
+    {
+      "id": "spike-testing",
+      "failure": "Spike creates queue backlog long after traffic drops",
+      "probe": "Apply controlled step-up/down and measure tail latency, backlog and drain time",
+      "evidence": "Time series and recovery"
+    },
+    {
+      "id": "soak-testing",
+      "failure": "Short test misses slow degradation",
+      "probe": "Run bounded soak with warm-up and trend resource use and errors",
+      "evidence": "Duration and trends"
+    },
+    {
+      "id": "concurrency-testing",
+      "failure": "Concurrent requests serialize or corrupt state",
+      "probe": "Exercise agreed concurrency and check throughput plus business invariants",
+      "evidence": "Concurrency matrix and state"
+    },
+    {
+      "id": "memory-leak-detection",
+      "failure": "Memory growth confused with normal caching",
+      "probe": "Repeat workload and distinguish retained memory from warm-up and GC",
+      "evidence": "Memory time series and baseline"
+    },
+    {
+      "id": "query-performance-audit",
+      "failure": "Query plan changes with realistic data skew",
+      "probe": "Measure actual representative query plans, rows and timing",
+      "evidence": "Plans and distributions"
+    },
+    {
+      "id": "n-plus-one-detection",
+      "failure": "N+1 hidden by tiny dataset",
+      "probe": "Measure query count against increasing cardinality",
+      "evidence": "Count vs size evidence"
+    },
+    {
+      "id": "capacity-planning",
+      "failure": "Capacity claim exceeds measurements",
+      "probe": "Calculate only observed throughput at agreed SLO with headroom and limits",
+      "evidence": "Measured capacity and assumptions"
+    }
+  ]
+}

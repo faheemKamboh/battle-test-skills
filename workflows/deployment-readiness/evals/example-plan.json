@@ -1,0 +1,165 @@
+{
+  "id": "plan-1",
+  "skill": "deployment-readiness",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "SSDF",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "SLSA",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "SRE-LAUNCH",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "KNIGHT",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "ci-cd-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "CI success omits required job",
+      "expected": "CI run IDs and job results",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "deployment-verification",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "Wrong artifact is deployed",
+      "expected": "Artifact provenance and deployment metadata",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "environment-parity-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "Staging lacks production-critical behavior",
+      "expected": "Redacted parity matrix",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "configuration-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "Missing config silently uses unsafe default",
+      "expected": "Config key policy and startup outcome",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "container-security-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "Container has excessive runtime privilege",
+      "expected": "Image and runtime configuration",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "backup-verification",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "Backup exists but is incomplete",
+      "expected": "Backup metadata and verification output",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "restore-verification",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "Restore returns success with missing records",
+      "expected": "Restore logs and independent diff",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "deployment-rollback-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "Rollback incompatible with new schema",
+      "expected": "Rollback or forward recovery result",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "zero-downtime-deployment-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "Rollout creates unavailable interval",
+      "expected": "Availability time series and revision",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "cold-start-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SSDF"
+      ],
+      "requirement": "Cold start hits dependency or timeout limits",
+      "expected": "Startup timing and dependency state",
+      "method": "synthetic fixture"
+    }
+  ]
+}

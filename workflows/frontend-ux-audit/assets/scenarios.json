@@ -1,0 +1,71 @@
+{
+  "skill": "frontend-ux-audit",
+  "version": "2.0.0",
+  "sources": [
+    "WCAG22",
+    "WAI-TOOLS",
+    "ISO25010"
+  ],
+  "scenarios": [
+    {
+      "id": "browser-testing",
+      "failure": "Browser unavailable or only DOM source inspected",
+      "probe": "Execute actual rendered user flow in supported browser; capture console and network",
+      "evidence": "Browser/version and trace or explicit block"
+    },
+    {
+      "id": "cross-browser-testing",
+      "failure": "Browser-specific API breaks a journey",
+      "probe": "Execute agreed browser matrix rather than claiming emulation is cross-browser testing",
+      "evidence": "Per-browser results"
+    },
+    {
+      "id": "responsive-design-testing",
+      "failure": "Small viewport hides controls",
+      "probe": "Check resize, zoom, long text and touch targets without horizontal clipping",
+      "evidence": "Viewport screenshots and interaction evidence"
+    },
+    {
+      "id": "visual-regression-testing",
+      "failure": "Visual diff approves broken baseline",
+      "probe": "Compare to approved baseline and inspect changed region plus behavior",
+      "evidence": "Baseline revision and diff"
+    },
+    {
+      "id": "accessibility-audit",
+      "failure": "Keyboard trap or unlabeled control",
+      "probe": "Check focus order, keyboard operation and accessible name; supplement automated scan with manual evaluation",
+      "evidence": "WCAG criterion and manual/automated results"
+    },
+    {
+      "id": "form-testing",
+      "failure": "Double submit or server error loses data",
+      "probe": "Submit invalid, repeated and interrupted forms; verify validation, state and retry",
+      "evidence": "Form trace and persisted effects"
+    },
+    {
+      "id": "navigation-audit",
+      "failure": "Deep link or back navigation loses context",
+      "probe": "Exercise direct URL, refresh, back, forward and permission-restricted links",
+      "evidence": "Navigation trace"
+    },
+    {
+      "id": "frontend-state-testing",
+      "failure": "Optimistic UI claims success after failure",
+      "probe": "Force safe server rejection and check UI rollback and authoritative state",
+      "evidence": "UI and API state"
+    },
+    {
+      "id": "usability-audit",
+      "failure": "Usability review relies on aesthetic preference",
+      "probe": "Evaluate representative task completion, errors and recovery against agreed usability criteria",
+      "evidence": "Task observations and specific friction"
+    },
+    {
+      "id": "localization-testing",
+      "failure": "Locale changes amount or date meaning",
+      "probe": "Exercise long translations, RTL if supported, locale number/date/time formats and timezone boundaries",
+      "evidence": "Locale matrix and actual values"
+    }
+  ]
+}

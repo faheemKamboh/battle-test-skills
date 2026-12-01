@@ -4,18 +4,18 @@ Review container images and runtime settings.
 
 Category: Infrastructure and deployment
 
-## Review
+## Consolidated implementation
 
-Retained in [Infrastructure and deployment review](../workflows/deployment-readiness/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Infrastructure and deployment review](../workflows/deployment-readiness/SKILL.md) · [Standards](../workflows/deployment-readiness/references/standards.md) · [Scenario matrix](../workflows/deployment-readiness/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Container has excessive runtime privilege.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Review image digest, user, capabilities, dependencies and mounted data in authorized environment.
+
+Evidence: Image and runtime configuration.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/deployment-readiness.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/deployment-readiness.md) · [Hardening results](../workflows/deployment-readiness/RESULTS.md)

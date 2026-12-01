@@ -1,0 +1,71 @@
+{
+  "skill": "discovery-audit",
+  "version": "2.0.0",
+  "sources": [
+    "ISO25010",
+    "ISO29119",
+    "SRE-LAUNCH"
+  ],
+  "scenarios": [
+    {
+      "id": "application-discovery",
+      "failure": "Hidden worker or scheduled entry point",
+      "probe": "Inventory routes, workers, tasks, CLI and webhooks; reconcile with repository manifests and runtime registry",
+      "evidence": "Entry-point inventory with unmatched items"
+    },
+    {
+      "id": "feature-inventory",
+      "failure": "Documented feature is missing or only partly wired",
+      "probe": "Trace each advertised feature from user action to durable outcome; exercise disabled and partially implemented paths",
+      "evidence": "Feature matrix with runtime or source trace"
+    },
+    {
+      "id": "requirements-traceability",
+      "failure": "Requirement silently contradicted by code",
+      "probe": "Trace approved requirement to implementation and acceptance test; surface disagreements rather than inventing rules",
+      "evidence": "Requirement IDs and conflicting observations"
+    },
+    {
+      "id": "user-journey-mapping",
+      "failure": "Alternative actor or interrupted journey omitted",
+      "probe": "Trace each critical journey for role, initial state, alternate entry, failure and recovery",
+      "evidence": "Journey graph and completed or blocked transitions"
+    },
+    {
+      "id": "incomplete-feature-detection",
+      "failure": "Happy-path UI hides an unfinished backend",
+      "probe": "Exercise incomplete operations to persistence; examine fallback and error paths",
+      "evidence": "Actual side effects and missing steps"
+    },
+    {
+      "id": "placeholder-detection",
+      "failure": "Demo content or placeholder response passes superficial check",
+      "probe": "Compare synthetic and real integrations in test; confirm placeholder reachability",
+      "evidence": "Stub location and observed response"
+    },
+    {
+      "id": "dead-code-detection",
+      "failure": "Dynamic registration makes code appear unused",
+      "probe": "Check reflection, plugin loading, references and runtime coverage before calling code dead",
+      "evidence": "Reference and runtime evidence"
+    },
+    {
+      "id": "integration-mapping",
+      "failure": "Unmapped dependency or hidden integration",
+      "probe": "Trace outbound calls and job/event flows; compare manifests and runtime traffic",
+      "evidence": "Dependency graph including owners and failure modes"
+    },
+    {
+      "id": "risk-based-testing",
+      "failure": "High-impact risk omitted by popularity ranking",
+      "probe": "Rank by impact, likelihood and detectability; challenge money, privacy and irreversible changes first",
+      "evidence": "Risk register and rationale"
+    },
+    {
+      "id": "production-readiness-audit",
+      "failure": "Release summary hides unknowns",
+      "probe": "Reconcile all critical requirements and open findings with gate evidence; label uncovered areas",
+      "evidence": "Coverage ledger and unresolved blockers"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "skill": "observability-audit",
+  "version": "2.0.0",
+  "sources": [
+    "OTEL",
+    "SRE-MON",
+    "KNIGHT",
+    "AWS-INCIDENT"
+  ],
+  "scenarios": [
+    {
+      "id": "logging-audit",
+      "failure": "Logs contain secrets or lack correlation",
+      "probe": "Inject marked synthetic data and request ID; inspect sanitized structured logs",
+      "evidence": "Redacted log sample and correlation"
+    },
+    {
+      "id": "error-monitoring-verification",
+      "failure": "Expected exception never reaches monitoring",
+      "probe": "Trigger safe known error and confirm event delivery and attribution",
+      "evidence": "Event ID and timestamp"
+    },
+    {
+      "id": "health-check-testing",
+      "failure": "Health check says ready despite failed dependency",
+      "probe": "Use controlled test outage; distinguish liveness and readiness and recover",
+      "evidence": "Health responses and dependency state"
+    },
+    {
+      "id": "alert-testing",
+      "failure": "Alert configured but not delivered",
+      "probe": "Trigger synthetic threshold and confirm recipient, timing and recovery signal",
+      "evidence": "Alert event and delivery record"
+    },
+    {
+      "id": "metrics-audit",
+      "failure": "Metric counts retries as successful operations",
+      "probe": "Reconcile metrics against independently observed transactions and error semantics",
+      "evidence": "Metric query and independent counts"
+    },
+    {
+      "id": "distributed-tracing-review",
+      "failure": "Trace breaks across asynchronous boundary",
+      "probe": "Trace request through jobs/dependencies using propagated context",
+      "evidence": "Trace IDs and missing spans"
+    },
+    {
+      "id": "incident-response-simulation",
+      "failure": "Incident runbook cannot be followed",
+      "probe": "Run tabletop or bounded exercise; record detection, ownership and actions",
+      "evidence": "Timeline and action gaps"
+    },
+    {
+      "id": "silent-failure-detection",
+      "failure": "Successful response hides data loss",
+      "probe": "Compare success signal with durable state and business events",
+      "evidence": "Response and per-key reconciliation"
+    },
+    {
+      "id": "slo-verification",
+      "failure": "SLO denominator or window is wrong",
+      "probe": "Compute independently using approved SLI, window and exclusions",
+      "evidence": "Formula, raw counts and result"
+    },
+    {
+      "id": "operational-cost-audit",
+      "failure": "Telemetry or infrastructure cost grows unbounded",
+      "probe": "Measure cardinality, retention, resource and cost trends; compare approved limits",
+      "evidence": "Measured usage and assumptions"
+    }
+  ]
+}

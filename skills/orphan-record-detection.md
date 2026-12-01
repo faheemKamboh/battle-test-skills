@@ -4,18 +4,18 @@ Find records with missing required relationships.
 
 Category: Database and integrity
 
-## Review
+## Consolidated implementation
 
-Retained in [Database and migration integrity](../workflows/database-integrity-audit/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Database and migration integrity](../workflows/database-integrity-audit/SKILL.md) · [Standards](../workflows/database-integrity-audit/references/standards.md) · [Scenario matrix](../workflows/database-integrity-audit/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Orphan records persist after deletes/import.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Run anti-join or equivalent integrity query and test lifecycle.
+
+Evidence: Orphan counts and examples.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/database-integrity-audit.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/database-integrity-audit.md) · [Hardening results](../workflows/database-integrity-audit/RESULTS.md)

@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "code-architecture-review",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "deep-code-review",
+      "status": "pass",
+      "clean": "deep-code-review.clean",
+      "fault": "deep-code-review.fault",
+      "target": "deep-code-review.target",
+      "verify": "deep-code-review.verify"
+    },
+    {
+      "id": "architecture-audit",
+      "status": "pass",
+      "clean": "architecture-audit.clean",
+      "fault": "architecture-audit.fault",
+      "target": "architecture-audit.target",
+      "verify": "architecture-audit.verify"
+    },
+    {
+      "id": "design-pattern-review",
+      "status": "pass",
+      "clean": "design-pattern-review.clean",
+      "fault": "design-pattern-review.fault",
+      "target": "design-pattern-review.target",
+      "verify": "design-pattern-review.verify"
+    },
+    {
+      "id": "code-complexity-analysis",
+      "status": "pass",
+      "clean": "code-complexity-analysis.clean",
+      "fault": "code-complexity-analysis.fault",
+      "target": "code-complexity-analysis.target",
+      "verify": "code-complexity-analysis.verify"
+    },
+    {
+      "id": "duplication-detection",
+      "status": "pass",
+      "clean": "duplication-detection.clean",
+      "fault": "duplication-detection.fault",
+      "target": "duplication-detection.target",
+      "verify": "duplication-detection.verify"
+    },
+    {
+      "id": "technical-debt-audit",
+      "status": "pass",
+      "clean": "technical-debt-audit.clean",
+      "fault": "technical-debt-audit.fault",
+      "target": "technical-debt-audit.target",
+      "verify": "technical-debt-audit.verify"
+    },
+    {
+      "id": "dependency-audit",
+      "status": "pass",
+      "clean": "dependency-audit.clean",
+      "fault": "dependency-audit.fault",
+      "target": "dependency-audit.target",
+      "verify": "dependency-audit.verify"
+    },
+    {
+      "id": "error-handling-review",
+      "status": "pass",
+      "clean": "error-handling-review.clean",
+      "fault": "error-handling-review.fault",
+      "target": "error-handling-review.target",
+      "verify": "error-handling-review.verify"
+    },
+    {
+      "id": "refactoring-safety",
+      "status": "pass",
+      "clean": "refactoring-safety.clean",
+      "fault": "refactoring-safety.fault",
+      "target": "refactoring-safety.target",
+      "verify": "refactoring-safety.verify"
+    },
+    {
+      "id": "maintainability-review",
+      "status": "pass",
+      "clean": "maintainability-review.clean",
+      "fault": "maintainability-review.fault",
+      "target": "maintainability-review.target",
+      "verify": "maintainability-review.verify"
+    }
+  ],
+  "findings": []
+}

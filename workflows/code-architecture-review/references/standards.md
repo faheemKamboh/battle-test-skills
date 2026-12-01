@@ -1,0 +1,29 @@
+# Standards and documented failures
+
+Reference entry points checked 2026-12-02. Read applicable primary material at execution time, pin the edition and locator, and check newer final guidance. These are candidate sources, not pre-certified requirement mappings. Full ISO text may require access; domain-specific compliance requires an authorized expert.
+
+## GOOGLE-REVIEW
+
+[Google Engineering Practices](https://google.github.io/eng-practices/)
+
+Type: community/industry guidance; living.
+
+Application: Review design, correctness, complexity, tests and code health.
+
+## SSDF
+
+[NIST SP 800-218 v1.1 final](https://csrc.nist.gov/pubs/sp/800/218/final)
+
+Type: government guidance.
+
+Application: Use secure development practices; check newer final editions, not draft as binding.
+
+## NIST-VERIFY
+
+[NIST IR 8397 (2021)](https://csrc.nist.gov/pubs/ir/8397/final)
+
+Type: government guidance.
+
+Application: Combine verification techniques and negative tests.
+
+For each adopted requirement, record exact locator, version, applicability, expected behavior and independent evidence. Research actual stack advisories, incident reports and vendor docs; add relevant failures to the approved test plan. Do not use a generic list as a substitute for this research.

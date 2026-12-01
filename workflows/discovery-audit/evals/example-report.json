@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "discovery-audit",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "application-discovery",
+      "status": "pass",
+      "clean": "application-discovery.clean",
+      "fault": "application-discovery.fault",
+      "target": "application-discovery.target",
+      "verify": "application-discovery.verify"
+    },
+    {
+      "id": "feature-inventory",
+      "status": "pass",
+      "clean": "feature-inventory.clean",
+      "fault": "feature-inventory.fault",
+      "target": "feature-inventory.target",
+      "verify": "feature-inventory.verify"
+    },
+    {
+      "id": "requirements-traceability",
+      "status": "pass",
+      "clean": "requirements-traceability.clean",
+      "fault": "requirements-traceability.fault",
+      "target": "requirements-traceability.target",
+      "verify": "requirements-traceability.verify"
+    },
+    {
+      "id": "user-journey-mapping",
+      "status": "pass",
+      "clean": "user-journey-mapping.clean",
+      "fault": "user-journey-mapping.fault",
+      "target": "user-journey-mapping.target",
+      "verify": "user-journey-mapping.verify"
+    },
+    {
+      "id": "incomplete-feature-detection",
+      "status": "pass",
+      "clean": "incomplete-feature-detection.clean",
+      "fault": "incomplete-feature-detection.fault",
+      "target": "incomplete-feature-detection.target",
+      "verify": "incomplete-feature-detection.verify"
+    },
+    {
+      "id": "placeholder-detection",
+      "status": "pass",
+      "clean": "placeholder-detection.clean",
+      "fault": "placeholder-detection.fault",
+      "target": "placeholder-detection.target",
+      "verify": "placeholder-detection.verify"
+    },
+    {
+      "id": "dead-code-detection",
+      "status": "pass",
+      "clean": "dead-code-detection.clean",
+      "fault": "dead-code-detection.fault",
+      "target": "dead-code-detection.target",
+      "verify": "dead-code-detection.verify"
+    },
+    {
+      "id": "integration-mapping",
+      "status": "pass",
+      "clean": "integration-mapping.clean",
+      "fault": "integration-mapping.fault",
+      "target": "integration-mapping.target",
+      "verify": "integration-mapping.verify"
+    },
+    {
+      "id": "risk-based-testing",
+      "status": "pass",
+      "clean": "risk-based-testing.clean",
+      "fault": "risk-based-testing.fault",
+      "target": "risk-based-testing.target",
+      "verify": "risk-based-testing.verify"
+    },
+    {
+      "id": "production-readiness-audit",
+      "status": "pass",
+      "clean": "production-readiness-audit.clean",
+      "fault": "production-readiness-audit.fault",
+      "target": "production-readiness-audit.target",
+      "verify": "production-readiness-audit.verify"
+    }
+  ],
+  "findings": []
+}

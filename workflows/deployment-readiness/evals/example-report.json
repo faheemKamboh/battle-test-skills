@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "deployment-readiness",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "ci-cd-audit",
+      "status": "pass",
+      "clean": "ci-cd-audit.clean",
+      "fault": "ci-cd-audit.fault",
+      "target": "ci-cd-audit.target",
+      "verify": "ci-cd-audit.verify"
+    },
+    {
+      "id": "deployment-verification",
+      "status": "pass",
+      "clean": "deployment-verification.clean",
+      "fault": "deployment-verification.fault",
+      "target": "deployment-verification.target",
+      "verify": "deployment-verification.verify"
+    },
+    {
+      "id": "environment-parity-testing",
+      "status": "pass",
+      "clean": "environment-parity-testing.clean",
+      "fault": "environment-parity-testing.fault",
+      "target": "environment-parity-testing.target",
+      "verify": "environment-parity-testing.verify"
+    },
+    {
+      "id": "configuration-audit",
+      "status": "pass",
+      "clean": "configuration-audit.clean",
+      "fault": "configuration-audit.fault",
+      "target": "configuration-audit.target",
+      "verify": "configuration-audit.verify"
+    },
+    {
+      "id": "container-security-audit",
+      "status": "pass",
+      "clean": "container-security-audit.clean",
+      "fault": "container-security-audit.fault",
+      "target": "container-security-audit.target",
+      "verify": "container-security-audit.verify"
+    },
+    {
+      "id": "backup-verification",
+      "status": "pass",
+      "clean": "backup-verification.clean",
+      "fault": "backup-verification.fault",
+      "target": "backup-verification.target",
+      "verify": "backup-verification.verify"
+    },
+    {
+      "id": "restore-verification",
+      "status": "pass",
+      "clean": "restore-verification.clean",
+      "fault": "restore-verification.fault",
+      "target": "restore-verification.target",
+      "verify": "restore-verification.verify"
+    },
+    {
+      "id": "deployment-rollback-testing",
+      "status": "pass",
+      "clean": "deployment-rollback-testing.clean",
+      "fault": "deployment-rollback-testing.fault",
+      "target": "deployment-rollback-testing.target",
+      "verify": "deployment-rollback-testing.verify"
+    },
+    {
+      "id": "zero-downtime-deployment-testing",
+      "status": "pass",
+      "clean": "zero-downtime-deployment-testing.clean",
+      "fault": "zero-downtime-deployment-testing.fault",
+      "target": "zero-downtime-deployment-testing.target",
+      "verify": "zero-downtime-deployment-testing.verify"
+    },
+    {
+      "id": "cold-start-testing",
+      "status": "pass",
+      "clean": "cold-start-testing.clean",
+      "fault": "cold-start-testing.fault",
+      "target": "cold-start-testing.target",
+      "verify": "cold-start-testing.verify"
+    }
+  ],
+  "findings": []
+}

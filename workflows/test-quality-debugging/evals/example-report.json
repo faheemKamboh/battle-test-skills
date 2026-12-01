@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "test-quality-debugging",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "test-coverage-analysis",
+      "status": "pass",
+      "clean": "test-coverage-analysis.clean",
+      "fault": "test-coverage-analysis.fault",
+      "target": "test-coverage-analysis.target",
+      "verify": "test-coverage-analysis.verify"
+    },
+    {
+      "id": "test-quality-audit",
+      "status": "pass",
+      "clean": "test-quality-audit.clean",
+      "fault": "test-quality-audit.fault",
+      "target": "test-quality-audit.target",
+      "verify": "test-quality-audit.verify"
+    },
+    {
+      "id": "flaky-test-detection",
+      "status": "pass",
+      "clean": "flaky-test-detection.clean",
+      "fault": "flaky-test-detection.fault",
+      "target": "flaky-test-detection.target",
+      "verify": "flaky-test-detection.verify"
+    },
+    {
+      "id": "test-suite-optimization",
+      "status": "pass",
+      "clean": "test-suite-optimization.clean",
+      "fault": "test-suite-optimization.fault",
+      "target": "test-suite-optimization.target",
+      "verify": "test-suite-optimization.verify"
+    },
+    {
+      "id": "test-data-generation",
+      "status": "pass",
+      "clean": "test-data-generation.clean",
+      "fault": "test-data-generation.fault",
+      "target": "test-data-generation.target",
+      "verify": "test-data-generation.verify"
+    },
+    {
+      "id": "test-isolation-audit",
+      "status": "pass",
+      "clean": "test-isolation-audit.clean",
+      "fault": "test-isolation-audit.fault",
+      "target": "test-isolation-audit.target",
+      "verify": "test-isolation-audit.verify"
+    },
+    {
+      "id": "mock-abuse-detection",
+      "status": "pass",
+      "clean": "mock-abuse-detection.clean",
+      "fault": "mock-abuse-detection.fault",
+      "target": "mock-abuse-detection.target",
+      "verify": "mock-abuse-detection.verify"
+    },
+    {
+      "id": "systematic-debugging",
+      "status": "pass",
+      "clean": "systematic-debugging.clean",
+      "fault": "systematic-debugging.fault",
+      "target": "systematic-debugging.target",
+      "verify": "systematic-debugging.verify"
+    },
+    {
+      "id": "regression-test-generation",
+      "status": "pass",
+      "clean": "regression-test-generation.clean",
+      "fault": "regression-test-generation.fault",
+      "target": "regression-test-generation.target",
+      "verify": "regression-test-generation.verify"
+    },
+    {
+      "id": "verification-before-completion",
+      "status": "pass",
+      "clean": "verification-before-completion.clean",
+      "fault": "verification-before-completion.fault",
+      "target": "verification-before-completion.target",
+      "verify": "verification-before-completion.verify"
+    }
+  ],
+  "findings": []
+}

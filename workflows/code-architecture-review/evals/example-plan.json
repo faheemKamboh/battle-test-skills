@@ -1,0 +1,156 @@
+{
+  "id": "plan-1",
+  "skill": "code-architecture-review",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "GOOGLE-REVIEW",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "SSDF",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "NIST-VERIFY",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "deep-code-review",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Diff appears correct but caller violates an assumption",
+      "expected": "File lines, actual input and outcome",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "architecture-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Dependency direction creates cyclic coupling",
+      "expected": "Graph and reproduction",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "design-pattern-review",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Abstraction obscures a domain invariant",
+      "expected": "Specific alternative and trade-off",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "code-complexity-analysis",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Complex branch hides untested state",
+      "expected": "Branch and case evidence",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "duplication-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Duplicated rules diverge across worker and request",
+      "expected": "Observed output differences",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "technical-debt-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Temporary shortcut becomes durable operational risk",
+      "expected": "Risk, owner and consequence",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "dependency-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Dependency API or version is assumed",
+      "expected": "Version and verified symbol or behavior",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "error-handling-review",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Failure gets swallowed or resource leaked",
+      "expected": "Error path and cleanup evidence",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "refactoring-safety",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Refactor silently changes behavior",
+      "expected": "Before and after results",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "maintainability-review",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "GOOGLE-REVIEW"
+      ],
+      "requirement": "Maintainability claim is subjective",
+      "expected": "Concrete examples and limitations",
+      "method": "synthetic fixture"
+    }
+  ]
+}

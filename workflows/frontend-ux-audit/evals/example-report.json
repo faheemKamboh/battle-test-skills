@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "frontend-ux-audit",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "browser-testing",
+      "status": "pass",
+      "clean": "browser-testing.clean",
+      "fault": "browser-testing.fault",
+      "target": "browser-testing.target",
+      "verify": "browser-testing.verify"
+    },
+    {
+      "id": "cross-browser-testing",
+      "status": "pass",
+      "clean": "cross-browser-testing.clean",
+      "fault": "cross-browser-testing.fault",
+      "target": "cross-browser-testing.target",
+      "verify": "cross-browser-testing.verify"
+    },
+    {
+      "id": "responsive-design-testing",
+      "status": "pass",
+      "clean": "responsive-design-testing.clean",
+      "fault": "responsive-design-testing.fault",
+      "target": "responsive-design-testing.target",
+      "verify": "responsive-design-testing.verify"
+    },
+    {
+      "id": "visual-regression-testing",
+      "status": "pass",
+      "clean": "visual-regression-testing.clean",
+      "fault": "visual-regression-testing.fault",
+      "target": "visual-regression-testing.target",
+      "verify": "visual-regression-testing.verify"
+    },
+    {
+      "id": "accessibility-audit",
+      "status": "pass",
+      "clean": "accessibility-audit.clean",
+      "fault": "accessibility-audit.fault",
+      "target": "accessibility-audit.target",
+      "verify": "accessibility-audit.verify"
+    },
+    {
+      "id": "form-testing",
+      "status": "pass",
+      "clean": "form-testing.clean",
+      "fault": "form-testing.fault",
+      "target": "form-testing.target",
+      "verify": "form-testing.verify"
+    },
+    {
+      "id": "navigation-audit",
+      "status": "pass",
+      "clean": "navigation-audit.clean",
+      "fault": "navigation-audit.fault",
+      "target": "navigation-audit.target",
+      "verify": "navigation-audit.verify"
+    },
+    {
+      "id": "frontend-state-testing",
+      "status": "pass",
+      "clean": "frontend-state-testing.clean",
+      "fault": "frontend-state-testing.fault",
+      "target": "frontend-state-testing.target",
+      "verify": "frontend-state-testing.verify"
+    },
+    {
+      "id": "usability-audit",
+      "status": "pass",
+      "clean": "usability-audit.clean",
+      "fault": "usability-audit.fault",
+      "target": "usability-audit.target",
+      "verify": "usability-audit.verify"
+    },
+    {
+      "id": "localization-testing",
+      "status": "pass",
+      "clean": "localization-testing.clean",
+      "fault": "localization-testing.fault",
+      "target": "localization-testing.target",
+      "verify": "localization-testing.verify"
+    }
+  ],
+  "findings": []
+}

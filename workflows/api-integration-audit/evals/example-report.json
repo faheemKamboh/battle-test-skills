@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "api-integration-audit",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "api-testing",
+      "status": "pass",
+      "clean": "api-testing.clean",
+      "fault": "api-testing.fault",
+      "target": "api-testing.target",
+      "verify": "api-testing.verify"
+    },
+    {
+      "id": "api-contract-testing",
+      "status": "pass",
+      "clean": "api-contract-testing.clean",
+      "fault": "api-contract-testing.fault",
+      "target": "api-contract-testing.target",
+      "verify": "api-contract-testing.verify"
+    },
+    {
+      "id": "api-schema-validation",
+      "status": "pass",
+      "clean": "api-schema-validation.clean",
+      "fault": "api-schema-validation.fault",
+      "target": "api-schema-validation.target",
+      "verify": "api-schema-validation.verify"
+    },
+    {
+      "id": "api-version-compatibility",
+      "status": "pass",
+      "clean": "api-version-compatibility.clean",
+      "fault": "api-version-compatibility.fault",
+      "target": "api-version-compatibility.target",
+      "verify": "api-version-compatibility.verify"
+    },
+    {
+      "id": "api-error-testing",
+      "status": "pass",
+      "clean": "api-error-testing.clean",
+      "fault": "api-error-testing.fault",
+      "target": "api-error-testing.target",
+      "verify": "api-error-testing.verify"
+    },
+    {
+      "id": "webhook-testing",
+      "status": "pass",
+      "clean": "webhook-testing.clean",
+      "fault": "webhook-testing.fault",
+      "target": "webhook-testing.target",
+      "verify": "webhook-testing.verify"
+    },
+    {
+      "id": "third-party-integration-testing",
+      "status": "pass",
+      "clean": "third-party-integration-testing.clean",
+      "fault": "third-party-integration-testing.fault",
+      "target": "third-party-integration-testing.target",
+      "verify": "third-party-integration-testing.verify"
+    },
+    {
+      "id": "retry-behavior-testing",
+      "status": "pass",
+      "clean": "retry-behavior-testing.clean",
+      "fault": "retry-behavior-testing.fault",
+      "target": "retry-behavior-testing.target",
+      "verify": "retry-behavior-testing.verify"
+    },
+    {
+      "id": "idempotency-testing",
+      "status": "pass",
+      "clean": "idempotency-testing.clean",
+      "fault": "idempotency-testing.fault",
+      "target": "idempotency-testing.target",
+      "verify": "idempotency-testing.verify"
+    },
+    {
+      "id": "rate-limit-testing",
+      "status": "pass",
+      "clean": "rate-limit-testing.clean",
+      "fault": "rate-limit-testing.fault",
+      "target": "rate-limit-testing.target",
+      "verify": "rate-limit-testing.verify"
+    }
+  ],
+  "findings": []
+}

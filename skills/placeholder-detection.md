@@ -4,18 +4,18 @@ Find dummy content, mock responses and unfinished screens.
 
 Category: Discovery and scope
 
-## Review
+## Consolidated implementation
 
-Retained in [Application discovery](../workflows/discovery-audit/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Application discovery](../workflows/discovery-audit/SKILL.md) · [Standards](../workflows/discovery-audit/references/standards.md) · [Scenario matrix](../workflows/discovery-audit/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Demo content or placeholder response passes superficial check.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Compare synthetic and real integrations in test; confirm placeholder reachability.
+
+Evidence: Stub location and observed response.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/discovery-audit.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/discovery-audit.md) · [Hardening results](../workflows/discovery-audit/RESULTS.md)

@@ -1,0 +1,71 @@
+{
+  "skill": "functional-qa",
+  "version": "2.0.0",
+  "sources": [
+    "ISO29119",
+    "NIST-VERIFY",
+    "NIST-COMB"
+  ],
+  "scenarios": [
+    {
+      "id": "unit-testing",
+      "failure": "Unit test passes while rule is wrong",
+      "probe": "Use independently computed expected values, invalid values and edge conditions",
+      "evidence": "Actual assertions and results"
+    },
+    {
+      "id": "integration-testing",
+      "failure": "Mocks bypass integration contract",
+      "probe": "Run real local component integration and verify persisted effects",
+      "evidence": "Integration execution and observed state"
+    },
+    {
+      "id": "end-to-end-testing",
+      "failure": "End-to-end success ignores persistence",
+      "probe": "Complete journey through actual interface then reload and query authoritative state",
+      "evidence": "Journey trace and persisted outcome"
+    },
+    {
+      "id": "regression-testing",
+      "failure": "Regression test never reproduces defect",
+      "probe": "Run test against known faulty version then repaired version",
+      "evidence": "Red-before and green-after logs"
+    },
+    {
+      "id": "smoke-testing",
+      "failure": "Smoke test proves only homepage",
+      "probe": "Exercise critical transactions and readiness dependencies",
+      "evidence": "Critical smoke results"
+    },
+    {
+      "id": "acceptance-testing",
+      "failure": "Acceptance criteria inferred from buggy implementation",
+      "probe": "Compare against approved requirements and independently derived examples",
+      "evidence": "Approved source and case outcomes"
+    },
+    {
+      "id": "negative-testing",
+      "failure": "Invalid inputs still modify state",
+      "probe": "Test rejection plus absence of side effects",
+      "evidence": "Response and before/after state"
+    },
+    {
+      "id": "boundary-value-testing",
+      "failure": "Off-by-one at range boundary",
+      "probe": "Exercise min-1, min, min+1, max-1, max, max+1 plus null where applicable",
+      "evidence": "Boundary matrix and results"
+    },
+    {
+      "id": "equivalence-partitioning",
+      "failure": "Equivalence classes miss representation variants",
+      "probe": "Partition by semantics, type, encoding and state; sample valid and invalid classes",
+      "evidence": "Partitions and representative outcomes"
+    },
+    {
+      "id": "pairwise-testing",
+      "failure": "Pairwise matrix ignores forbidden combinations",
+      "probe": "Generate constrained pairwise cases; add high-risk higher-order interactions",
+      "evidence": "Coverage and explicit exclusions"
+    }
+  ]
+}

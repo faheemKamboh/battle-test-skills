@@ -4,18 +4,18 @@ Check payloads against documented schemas.
 
 Category: API and integrations
 
-## Review
+## Consolidated implementation
 
-Retained in [API and integration testing](../workflows/api-integration-audit/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[API and integration testing](../workflows/api-integration-audit/SKILL.md) · [Standards](../workflows/api-integration-audit/references/standards.md) · [Scenario matrix](../workflows/api-integration-audit/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Null, extra or incorrectly typed field accepted.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Validate schema dialect, required fields, nullability, types and error response.
+
+Evidence: Schema version and failing case.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/api-integration-audit.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/api-integration-audit.md) · [Hardening results](../workflows/api-integration-audit/RESULTS.md)

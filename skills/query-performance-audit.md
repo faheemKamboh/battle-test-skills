@@ -4,18 +4,18 @@ Inspect expensive queries and execution plans.
 
 Category: Performance
 
-## Review
+## Consolidated implementation
 
-Retained in [Performance and capacity testing](../workflows/performance-audit/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Performance and capacity testing](../workflows/performance-audit/SKILL.md) · [Standards](../workflows/performance-audit/references/standards.md) · [Scenario matrix](../workflows/performance-audit/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Query plan changes with realistic data skew.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Measure actual representative query plans, rows and timing.
+
+Evidence: Plans and distributions.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/performance-audit.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/performance-audit.md) · [Hardening results](../workflows/performance-audit/RESULTS.md)

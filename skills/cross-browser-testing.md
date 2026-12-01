@@ -4,18 +4,18 @@ Compare behavior in supported browsers.
 
 Category: Frontend and UX
 
-## Review
+## Consolidated implementation
 
-Retained in [Frontend and UX testing](../workflows/frontend-ux-audit/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Frontend and UX testing](../workflows/frontend-ux-audit/SKILL.md) · [Standards](../workflows/frontend-ux-audit/references/standards.md) · [Scenario matrix](../workflows/frontend-ux-audit/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Browser-specific API breaks a journey.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Execute agreed browser matrix rather than claiming emulation is cross-browser testing.
+
+Evidence: Per-browser results.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/frontend-ux-audit.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/frontend-ux-audit.md) · [Hardening results](../workflows/frontend-ux-audit/RESULTS.md)

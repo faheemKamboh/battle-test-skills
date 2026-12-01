@@ -1,0 +1,229 @@
+{
+  "id": "plan-1",
+  "skill": "application-security-audit",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "ASVS",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "WSTG",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "OWASP-API",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "CWE",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "SSDF",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "threat-modeling",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Unmapped asset or trust boundary",
+      "expected": "Threat model and control map",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "owasp-security-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Checklist passes without requirement coverage",
+      "expected": "ASVS IDs and outcomes",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "static-security-analysis",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Scanner finding treated as confirmed",
+      "expected": "Sanitized finding and reachability evidence",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "dynamic-security-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Dynamic scan runs beyond authorization",
+      "expected": "Scope, tool settings and evidence",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "authentication-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Alternative authentication flow lacks same assurance",
+      "expected": "Auth-flow matrix and state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "authorization-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Object-level permission absent",
+      "expected": "Actor/resource matrix",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "privilege-escalation-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Role update fails to revoke privilege",
+      "expected": "Before/after role and access trace",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "tenant-isolation-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Cross-tenant leakage through query, job or export",
+      "expected": "Tenant/action matrix and sanitized output",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "injection-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Untrusted input reaches unsafe interpretation",
+      "expected": "Source trace and minimal safe case",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "session-security-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Session still valid after logout or expiry",
+      "expected": "Session lifecycle outcomes",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "file-upload-security",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Uploaded files can be served outside intended policy",
+      "expected": "Upload and retrieval outcomes",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "secret-scanning",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Secret scanner exposes secret in report",
+      "expected": "Redacted scanner results",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "dependency-vulnerability-scanning",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Known dependency issue applies to reachable code",
+      "expected": "Advisory ID and installed version",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "security-header-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Headers are present but incorrect for context",
+      "expected": "Response headers and applicable control",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "data-privacy-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ASVS"
+      ],
+      "requirement": "Sensitive data appears in logs, exports or cache",
+      "expected": "Sanitized data flow and observations",
+      "method": "synthetic fixture"
+    }
+  ]
+}

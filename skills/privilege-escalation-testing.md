@@ -4,18 +4,18 @@ Check that low-privilege test accounts cannot exceed their permissions.
 
 Category: Security
 
-## Review
+## Consolidated implementation
 
-Retained in [Application security review](../workflows/application-security-audit/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Application security review](../workflows/application-security-audit/SKILL.md) · [Standards](../workflows/application-security-audit/references/standards.md) · [Scenario matrix](../workflows/application-security-audit/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Role update fails to revoke privilege.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Verify permission changes, session refresh and access decisions in synthetic roles.
+
+Evidence: Before/after role and access trace.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/application-security-audit.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/application-security-audit.md) · [Hardening results](../workflows/application-security-audit/RESULTS.md)

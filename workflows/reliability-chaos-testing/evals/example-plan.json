@@ -1,0 +1,165 @@
+{
+  "id": "plan-1",
+  "skill": "reliability-chaos-testing",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "CHAOS",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "SRE-LAUNCH",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "GITHUB-INCIDENT",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "AWS-INCIDENT",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "chaos-engineering",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Experiment lacks steady-state baseline",
+      "expected": "Hypothesis and before/during/after metrics",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "network-failure-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Intermittent network causes ambiguous commit",
+      "expected": "Fault timeline and state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "database-outage-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Database outage yields false success",
+      "expected": "Observed responses and state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "resource-exhaustion-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Resource pressure causes cascading failure",
+      "expected": "Resource limits and recovery",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "service-crash-recovery",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Crash between steps leaves partially applied work",
+      "expected": "Checkpoint, restart and state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "dependency-outage-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Dependency outage triggers cascading retries",
+      "expected": "Retry counts and user-visible outcome",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "timeout-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Timeout does not cancel downstream work",
+      "expected": "Timing and downstream state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "background-job-reliability",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Job retry duplicates effect or loses work",
+      "expected": "Job IDs, attempts and durable state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "graceful-degradation-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Fallback returns misleading stale data",
+      "expected": "User-visible behavior and source freshness",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "disaster-recovery-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "CHAOS"
+      ],
+      "requirement": "Recovery plan has never been exercised",
+      "expected": "Recovery timeline and restored records",
+      "method": "synthetic fixture"
+    }
+  ]
+}

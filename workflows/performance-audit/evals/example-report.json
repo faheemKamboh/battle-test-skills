@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "performance-audit",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "performance-profiling",
+      "status": "pass",
+      "clean": "performance-profiling.clean",
+      "fault": "performance-profiling.fault",
+      "target": "performance-profiling.target",
+      "verify": "performance-profiling.verify"
+    },
+    {
+      "id": "load-testing",
+      "status": "pass",
+      "clean": "load-testing.clean",
+      "fault": "load-testing.fault",
+      "target": "load-testing.target",
+      "verify": "load-testing.verify"
+    },
+    {
+      "id": "stress-testing",
+      "status": "pass",
+      "clean": "stress-testing.clean",
+      "fault": "stress-testing.fault",
+      "target": "stress-testing.target",
+      "verify": "stress-testing.verify"
+    },
+    {
+      "id": "spike-testing",
+      "status": "pass",
+      "clean": "spike-testing.clean",
+      "fault": "spike-testing.fault",
+      "target": "spike-testing.target",
+      "verify": "spike-testing.verify"
+    },
+    {
+      "id": "soak-testing",
+      "status": "pass",
+      "clean": "soak-testing.clean",
+      "fault": "soak-testing.fault",
+      "target": "soak-testing.target",
+      "verify": "soak-testing.verify"
+    },
+    {
+      "id": "concurrency-testing",
+      "status": "pass",
+      "clean": "concurrency-testing.clean",
+      "fault": "concurrency-testing.fault",
+      "target": "concurrency-testing.target",
+      "verify": "concurrency-testing.verify"
+    },
+    {
+      "id": "memory-leak-detection",
+      "status": "pass",
+      "clean": "memory-leak-detection.clean",
+      "fault": "memory-leak-detection.fault",
+      "target": "memory-leak-detection.target",
+      "verify": "memory-leak-detection.verify"
+    },
+    {
+      "id": "query-performance-audit",
+      "status": "pass",
+      "clean": "query-performance-audit.clean",
+      "fault": "query-performance-audit.fault",
+      "target": "query-performance-audit.target",
+      "verify": "query-performance-audit.verify"
+    },
+    {
+      "id": "n-plus-one-detection",
+      "status": "pass",
+      "clean": "n-plus-one-detection.clean",
+      "fault": "n-plus-one-detection.fault",
+      "target": "n-plus-one-detection.target",
+      "verify": "n-plus-one-detection.verify"
+    },
+    {
+      "id": "capacity-planning",
+      "status": "pass",
+      "clean": "capacity-planning.clean",
+      "fault": "capacity-planning.fault",
+      "target": "capacity-planning.target",
+      "verify": "capacity-planning.verify"
+    }
+  ],
+  "findings": []
+}

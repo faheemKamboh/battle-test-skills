@@ -1,0 +1,72 @@
+{
+  "skill": "api-integration-audit",
+  "version": "2.0.0",
+  "sources": [
+    "OPENAPI",
+    "HTTP",
+    "PROBLEM",
+    "OWASP-API"
+  ],
+  "scenarios": [
+    {
+      "id": "api-testing",
+      "failure": "Success response hides failed effect",
+      "probe": "Assert response contract and durable result; compare allowed and forbidden roles",
+      "evidence": "Request/response and state"
+    },
+    {
+      "id": "api-contract-testing",
+      "failure": "Provider schema passes while consumer breaks",
+      "probe": "Run consumer contract and provider verification on real serialized messages",
+      "evidence": "Consumer/provider contract results"
+    },
+    {
+      "id": "api-schema-validation",
+      "failure": "Null, extra or incorrectly typed field accepted",
+      "probe": "Validate schema dialect, required fields, nullability, types and error response",
+      "evidence": "Schema version and failing case"
+    },
+    {
+      "id": "api-version-compatibility",
+      "failure": "Breaking change affects older client",
+      "probe": "Compare old/new contract and execute supported client versions",
+      "evidence": "Compatibility matrix"
+    },
+    {
+      "id": "api-error-testing",
+      "failure": "Misleading status or leaked error details",
+      "probe": "Check HTTP semantics and stable sanitized problem responses",
+      "evidence": "Status, headers and body"
+    },
+    {
+      "id": "webhook-testing",
+      "failure": "Webhook duplicate or out-of-order arrival corrupts state",
+      "probe": "Use signed synthetic events and sandbox; verify repeated delivery and event ordering behavior",
+      "evidence": "Event IDs and durable state"
+    },
+    {
+      "id": "third-party-integration-testing",
+      "failure": "External dependency returns partial or malformed response",
+      "probe": "Stub bounded timeout, invalid payload and unavailable service; verify fallback",
+      "evidence": "Sandbox trace and final outcome"
+    },
+    {
+      "id": "retry-behavior-testing",
+      "failure": "Retry storm amplifies failure",
+      "probe": "Simulate transient failure, then check limits, timing, jitter and cancellation",
+      "evidence": "Attempt timestamps and count"
+    },
+    {
+      "id": "idempotency-testing",
+      "failure": "Same operation executes twice after ambiguous timeout",
+      "probe": "Repeat request with approved idempotency strategy and verify one durable effect",
+      "evidence": "Key, responses and state"
+    },
+    {
+      "id": "rate-limit-testing",
+      "failure": "Quota limit inconsistent under concurrency",
+      "probe": "Exercise bounded permitted and throttled requests, recovery and actor isolation",
+      "evidence": "Request counts, status and recovery"
+    }
+  ]
+}

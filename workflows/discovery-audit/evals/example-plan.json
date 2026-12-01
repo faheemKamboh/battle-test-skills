@@ -1,0 +1,156 @@
+{
+  "id": "plan-1",
+  "skill": "discovery-audit",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "ISO25010",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "ISO29119",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "SRE-LAUNCH",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "application-discovery",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "Hidden worker or scheduled entry point",
+      "expected": "Entry-point inventory with unmatched items",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "feature-inventory",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "Documented feature is missing or only partly wired",
+      "expected": "Feature matrix with runtime or source trace",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "requirements-traceability",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "Requirement silently contradicted by code",
+      "expected": "Requirement IDs and conflicting observations",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "user-journey-mapping",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "Alternative actor or interrupted journey omitted",
+      "expected": "Journey graph and completed or blocked transitions",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "incomplete-feature-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "Happy-path UI hides an unfinished backend",
+      "expected": "Actual side effects and missing steps",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "placeholder-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "Demo content or placeholder response passes superficial check",
+      "expected": "Stub location and observed response",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "dead-code-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "Dynamic registration makes code appear unused",
+      "expected": "Reference and runtime evidence",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "integration-mapping",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "Unmapped dependency or hidden integration",
+      "expected": "Dependency graph including owners and failure modes",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "risk-based-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "High-impact risk omitted by popularity ranking",
+      "expected": "Risk register and rationale",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "production-readiness-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "ISO25010"
+      ],
+      "requirement": "Release summary hides unknowns",
+      "expected": "Coverage ledger and unresolved blockers",
+      "method": "synthetic fixture"
+    }
+  ]
+}

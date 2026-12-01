@@ -1,0 +1,72 @@
+{
+  "skill": "business-financial-audit",
+  "version": "2.0.0",
+  "sources": [
+    "IAS2",
+    "IAS8",
+    "ISO29119",
+    "KNIGHT"
+  ],
+  "scenarios": [
+    {
+      "id": "business-invariant-testing",
+      "failure": "Invariant holds per operation but fails across sequence",
+      "probe": "Generate permitted and prohibited sequences; compare independent invariant after every step",
+      "evidence": "Sequence and expected/actual state"
+    },
+    {
+      "id": "financial-calculation-audit",
+      "failure": "Shared calculation duplicates production error",
+      "probe": "Use independent exact arithmetic and approved examples for taxes, discounts and charges",
+      "evidence": "Calculation breakdown and source rule"
+    },
+    {
+      "id": "decimal-precision-testing",
+      "failure": "Repeated rounding accumulates discrepancies",
+      "probe": "Test fractional quantities, ties, negative adjustments and policy-defined rounding stage",
+      "evidence": "Exact expected and observed amounts"
+    },
+    {
+      "id": "ledger-reconciliation",
+      "failure": "Ledger totals match while entries misallocated",
+      "probe": "Reconcile transaction IDs, accounts, periods, currencies and balanced postings where applicable",
+      "evidence": "Per-entry and aggregate reconciliation"
+    },
+    {
+      "id": "balance-integrity-testing",
+      "failure": "Balance changes after backdated edit",
+      "probe": "Recompute opening, movements and closing by effective date and entity",
+      "evidence": "Independent period reconciliation"
+    },
+    {
+      "id": "payment-integrity-testing",
+      "failure": "Duplicate or interrupted payment creates two effects",
+      "probe": "Repeat synthetic payment, partial payment, reversal and timeout; verify durable effect",
+      "evidence": "Payment IDs and ledger state"
+    },
+    {
+      "id": "inventory-reconciliation",
+      "failure": "Concurrent sale oversells or misstates stock",
+      "probe": "Exercise reservations, transfers, returns, adjustments and concurrent sales with synthetic data",
+      "evidence": "Per-lot movement and closing stock"
+    },
+    {
+      "id": "business-rule-conflict-testing",
+      "failure": "Two approved rules conflict",
+      "probe": "Construct conflicting case and obtain domain decision rather than choosing silently",
+      "evidence": "Rule IDs and unresolved or approved resolution"
+    },
+    {
+      "id": "historical-data-integrity",
+      "failure": "Historical report changes after new policy",
+      "probe": "Verify historical as-of reporting and corrections under approved policy",
+      "evidence": "Versioned report and event history"
+    },
+    {
+      "id": "audit-trail-verification",
+      "failure": "Sensitive edit bypasses audit trail",
+      "probe": "Verify actor, timestamp, reason and old/new values or approved event references",
+      "evidence": "Audit record and actual change"
+    }
+  ]
+}

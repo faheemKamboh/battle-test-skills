@@ -1,0 +1,103 @@
+{
+  "skill": "application-security-audit",
+  "version": "2.0.0",
+  "sources": [
+    "ASVS",
+    "WSTG",
+    "OWASP-API",
+    "CWE",
+    "SSDF"
+  ],
+  "scenarios": [
+    {
+      "id": "threat-modeling",
+      "failure": "Unmapped asset or trust boundary",
+      "probe": "Map assets, flows and actors including jobs, storage and admin paths; assign threat and control",
+      "evidence": "Threat model and control map"
+    },
+    {
+      "id": "owasp-security-audit",
+      "failure": "Checklist passes without requirement coverage",
+      "probe": "Select applicable ASVS level and versioned requirements; trace each to observed evidence and exclusions",
+      "evidence": "ASVS IDs and outcomes"
+    },
+    {
+      "id": "static-security-analysis",
+      "failure": "Scanner finding treated as confirmed",
+      "probe": "Run approved static scanner and manually trace candidate to reachable behavior",
+      "evidence": "Sanitized finding and reachability evidence"
+    },
+    {
+      "id": "dynamic-security-testing",
+      "failure": "Dynamic scan runs beyond authorization",
+      "probe": "Restrict scanner targets and rates to approved isolated scope; verify findings minimally",
+      "evidence": "Scope, tool settings and evidence"
+    },
+    {
+      "id": "authentication-testing",
+      "failure": "Alternative authentication flow lacks same assurance",
+      "probe": "Test intended assurance across supported login, recovery and session flows using synthetic accounts",
+      "evidence": "Auth-flow matrix and state"
+    },
+    {
+      "id": "authorization-testing",
+      "failure": "Object-level permission absent",
+      "probe": "Use authorized synthetic roles and owned/non-owned test records; verify denial and unchanged state",
+      "evidence": "Actor/resource matrix"
+    },
+    {
+      "id": "privilege-escalation-testing",
+      "failure": "Role update fails to revoke privilege",
+      "probe": "Verify permission changes, session refresh and access decisions in synthetic roles",
+      "evidence": "Before/after role and access trace"
+    },
+    {
+      "id": "tenant-isolation-testing",
+      "failure": "Cross-tenant leakage through query, job or export",
+      "probe": "Verify each relevant data surface with two synthetic tenants and expected isolation",
+      "evidence": "Tenant/action matrix and sanitized output"
+    },
+    {
+      "id": "injection-testing",
+      "failure": "Untrusted input reaches unsafe interpretation",
+      "probe": "Use benign synthetic boundary inputs and approved tooling; verify parameterization or safe handling",
+      "evidence": "Source trace and minimal safe case"
+    },
+    {
+      "id": "session-security-testing",
+      "failure": "Session still valid after logout or expiry",
+      "probe": "Check logout, expiration, rotation and revocation behavior on test sessions",
+      "evidence": "Session lifecycle outcomes"
+    },
+    {
+      "id": "file-upload-security",
+      "failure": "Uploaded files can be served outside intended policy",
+      "probe": "Use harmless synthetic files; verify type, size, authorization and safe serving behavior",
+      "evidence": "Upload and retrieval outcomes"
+    },
+    {
+      "id": "secret-scanning",
+      "failure": "Secret scanner exposes secret in report",
+      "probe": "Check only sanitized fingerprints and locations; avoid printing values or exercising credentials",
+      "evidence": "Redacted scanner results"
+    },
+    {
+      "id": "dependency-vulnerability-scanning",
+      "failure": "Known dependency issue applies to reachable code",
+      "probe": "Check lockfile, official advisory, affected range and usage; verify mitigation",
+      "evidence": "Advisory ID and installed version"
+    },
+    {
+      "id": "security-header-audit",
+      "failure": "Headers are present but incorrect for context",
+      "probe": "Verify relevant headers, cookie flags and policy on actual responses",
+      "evidence": "Response headers and applicable control"
+    },
+    {
+      "id": "data-privacy-audit",
+      "failure": "Sensitive data appears in logs, exports or cache",
+      "probe": "Use marked synthetic data and inspect authorized surfaces; check redaction and retention",
+      "evidence": "Sanitized data flow and observations"
+    }
+  ]
+}

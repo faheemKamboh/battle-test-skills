@@ -4,18 +4,18 @@ Create representative synthetic test data.
 
 Category: Test quality and debugging
 
-## Review
+## Consolidated implementation
 
-Retained in [Test quality and debugging](../workflows/test-quality-debugging/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Test quality and debugging](../workflows/test-quality-debugging/SKILL.md) · [Standards](../workflows/test-quality-debugging/references/standards.md) · [Scenario matrix](../workflows/test-quality-debugging/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Fixture data unrealistic or leaks private information.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Generate synthetic distributions, boundary states and duplicates; verify representativeness.
+
+Evidence: Fixture provenance and coverage.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/test-quality-debugging.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/test-quality-debugging.md) · [Hardening results](../workflows/test-quality-debugging/RESULTS.md)

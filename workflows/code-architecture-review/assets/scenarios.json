@@ -1,0 +1,71 @@
+{
+  "skill": "code-architecture-review",
+  "version": "2.0.0",
+  "sources": [
+    "GOOGLE-REVIEW",
+    "SSDF",
+    "NIST-VERIFY"
+  ],
+  "scenarios": [
+    {
+      "id": "deep-code-review",
+      "failure": "Diff appears correct but caller violates an assumption",
+      "probe": "Trace inputs, nulls, failures, callers and external contracts; reproduce a counterexample",
+      "evidence": "File lines, actual input and outcome"
+    },
+    {
+      "id": "architecture-audit",
+      "failure": "Dependency direction creates cyclic coupling",
+      "probe": "Trace boundaries and runtime call graph; test unavailable dependency and ownership ambiguity",
+      "evidence": "Graph and reproduction"
+    },
+    {
+      "id": "design-pattern-review",
+      "failure": "Abstraction obscures a domain invariant",
+      "probe": "Compare design against domain constraints; identify concrete maintenance or correctness consequence",
+      "evidence": "Specific alternative and trade-off"
+    },
+    {
+      "id": "code-complexity-analysis",
+      "failure": "Complex branch hides untested state",
+      "probe": "Enumerate branches and meaningful conditions; target high-risk combinations rather than raw complexity alone",
+      "evidence": "Branch and case evidence"
+    },
+    {
+      "id": "duplication-detection",
+      "failure": "Duplicated rules diverge across worker and request",
+      "probe": "Run same independent expected inputs through both paths",
+      "evidence": "Observed output differences"
+    },
+    {
+      "id": "technical-debt-audit",
+      "failure": "Temporary shortcut becomes durable operational risk",
+      "probe": "Trace debt to failure or maintenance cost; separate actionable issue from preference",
+      "evidence": "Risk, owner and consequence"
+    },
+    {
+      "id": "dependency-audit",
+      "failure": "Dependency API or version is assumed",
+      "probe": "Check installed definitions, lockfile, advisories and runtime usage",
+      "evidence": "Version and verified symbol or behavior"
+    },
+    {
+      "id": "error-handling-review",
+      "failure": "Failure gets swallowed or resource leaked",
+      "probe": "Inject bounded exception and inspect result, cleanup, transaction and logging",
+      "evidence": "Error path and cleanup evidence"
+    },
+    {
+      "id": "refactoring-safety",
+      "failure": "Refactor silently changes behavior",
+      "probe": "Capture golden or property baseline, then compare old/new behavior including errors",
+      "evidence": "Before and after results"
+    },
+    {
+      "id": "maintainability-review",
+      "failure": "Maintainability claim is subjective",
+      "probe": "Identify repeated change cost, ownership gaps and tests; quantify when possible",
+      "evidence": "Concrete examples and limitations"
+    }
+  ]
+}

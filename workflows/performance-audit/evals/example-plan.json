@@ -1,0 +1,156 @@
+{
+  "id": "plan-1",
+  "skill": "performance-audit",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "SRE-LAUNCH",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "SRE-MON",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "CLOUDFLARE",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "performance-profiling",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "Profiler reports hot code but misses wait time",
+      "expected": "Profile and workload",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "load-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "Load test uses unrealistic traffic",
+      "expected": "Load configuration and latency/error/throughput",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "stress-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "Stress test damages shared environment",
+      "expected": "Ramp, limits and outcome",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "spike-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "Spike creates queue backlog long after traffic drops",
+      "expected": "Time series and recovery",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "soak-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "Short test misses slow degradation",
+      "expected": "Duration and trends",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "concurrency-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "Concurrent requests serialize or corrupt state",
+      "expected": "Concurrency matrix and state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "memory-leak-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "Memory growth confused with normal caching",
+      "expected": "Memory time series and baseline",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "query-performance-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "Query plan changes with realistic data skew",
+      "expected": "Plans and distributions",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "n-plus-one-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "N+1 hidden by tiny dataset",
+      "expected": "Count vs size evidence",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "capacity-planning",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "SRE-LAUNCH"
+      ],
+      "requirement": "Capacity claim exceeds measurements",
+      "expected": "Measured capacity and assumptions",
+      "method": "synthetic fixture"
+    }
+  ]
+}

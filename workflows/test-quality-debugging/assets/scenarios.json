@@ -1,0 +1,71 @@
+{
+  "skill": "test-quality-debugging",
+  "version": "2.0.0",
+  "sources": [
+    "ISO29119",
+    "NIST-VERIFY",
+    "GOOGLE-REVIEW"
+  ],
+  "scenarios": [
+    {
+      "id": "test-coverage-analysis",
+      "failure": "Coverage percentage hides untested critical behavior",
+      "probe": "Map requirements and branch risk to meaningful assertions; inspect uncovered paths",
+      "evidence": "Traceability and coverage gaps"
+    },
+    {
+      "id": "test-quality-audit",
+      "failure": "Assertion passes without observing intended effect",
+      "probe": "Challenge test by changing actual behavior; verify assertion fails",
+      "evidence": "Mutation or negative control"
+    },
+    {
+      "id": "flaky-test-detection",
+      "failure": "Intermittent pass hides flakiness",
+      "probe": "Repeat in fresh process, order and seed; capture failure frequency and environmental factors",
+      "evidence": "Run matrix and seed"
+    },
+    {
+      "id": "test-suite-optimization",
+      "failure": "Optimization removes useful test coverage",
+      "probe": "Compare test behavior, sensitivity and duration before/after",
+      "evidence": "Runtime and equivalent evidence"
+    },
+    {
+      "id": "test-data-generation",
+      "failure": "Fixture data unrealistic or leaks private information",
+      "probe": "Generate synthetic distributions, boundary states and duplicates; verify representativeness",
+      "evidence": "Fixture provenance and coverage"
+    },
+    {
+      "id": "test-isolation-audit",
+      "failure": "Shared mutable state contaminates tests",
+      "probe": "Run isolated and randomized order; inspect cleanup and dependencies",
+      "evidence": "Order-dependent reproduction"
+    },
+    {
+      "id": "mock-abuse-detection",
+      "failure": "Mock substitutes behavior under test",
+      "probe": "Use real integration boundary or validate mock contract; demonstrate mismatch",
+      "evidence": "Real vs mocked result"
+    },
+    {
+      "id": "systematic-debugging",
+      "failure": "Fix targets symptom not cause",
+      "probe": "Reproduce, isolate first divergence and verify hypothesis before fix",
+      "evidence": "Trace and falsified alternatives"
+    },
+    {
+      "id": "regression-test-generation",
+      "failure": "Regression added after fix never fails on original",
+      "probe": "Run against faulty baseline and repaired revision without changing assertion",
+      "evidence": "Red/green outputs"
+    },
+    {
+      "id": "verification-before-completion",
+      "failure": "Completion claim uses stale or partial suite output",
+      "probe": "Bind fresh results to revision and required scope; report failures, skips and blocked checks",
+      "evidence": "Run IDs, commands and exit statuses"
+    }
+  ]
+}

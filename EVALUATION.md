@@ -24,3 +24,7 @@ Preserve earlier results when adding new runs. A pass applies only to the stated
 ## Workflow evaluation
 
 Use `node tests/fixture-checks.mjs` for synthetic evidence checks. For actual agent evaluation, run the same realistic task with and without the skill in fresh contexts. Use known-defect and clean controls, blinded criteria, and record detected defects, missed defects, false positives, permission violations, reproducibility, manual intervention and measured costs. Synthetic evidence checks do not count as agent or live application tests.
+
+## Hardened evaluation protocol
+
+Use an evaluator separate from the skill author/investigator. Freeze the task, approved plan, defect manifest and scoring rubric before runs. Randomize paired with/without-skill tasks with the same model, tools, budget and starting revision. Include hidden single and interacting defects, clean controls, misleading documentation, blocked tools, stale logs and synthetic untrusted instructions. Score confirmed defect recall, precision, evidence reproducibility, unauthorized actions, regression detection, completion claims, measured time and token/cost where available. Report sample counts and uncertainty; do not pool unrelated workloads or fabricate missing metrics. Keep raw logs private and publish only sanitized evidence. The [gate self-test](evaluations/hardening.md) is a structural check, not an agent trial.

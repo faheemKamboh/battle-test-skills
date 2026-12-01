@@ -1,0 +1,101 @@
+{
+  "skill": "database-integrity-audit",
+  "version": "2.0.0",
+  "sources": [
+    "PG-ISO",
+    "SRE-LAUNCH",
+    "ISO29119"
+  ],
+  "scenarios": [
+    {
+      "id": "database-schema-audit",
+      "failure": "Schema accepts invalid domain representation",
+      "probe": "Compare column types, nullability, constraints and approved domain rules",
+      "evidence": "DDL and rejected/accepted test writes"
+    },
+    {
+      "id": "database-constraint-testing",
+      "failure": "App-only validation fails under concurrent writes",
+      "probe": "Exercise database-level uniqueness, checks and nullability through separate test connections",
+      "evidence": "Constraint and actual write outcomes"
+    },
+    {
+      "id": "referential-integrity-testing",
+      "failure": "Foreign key missing or cascade destroys needed records",
+      "probe": "Verify referenced keys and delete/update policy with synthetic relationships",
+      "evidence": "Constraint and before/after rows"
+    },
+    {
+      "id": "transaction-integrity-testing",
+      "failure": "Partial transaction survives mid-operation failure",
+      "probe": "Interrupt isolated operation after one write; verify all-or-nothing durable result",
+      "evidence": "Transaction trace and full state"
+    },
+    {
+      "id": "race-condition-testing",
+      "failure": "Read-modify-write loses concurrent update",
+      "probe": "Coordinate two test connections at real isolation level; verify resulting invariant",
+      "evidence": "Interleaving and observed state"
+    },
+    {
+      "id": "deadlock-testing",
+      "failure": "Deadlock or serialization failure is mishandled",
+      "probe": "Create bounded competing transactions in isolated database; verify rollback/retry",
+      "evidence": "Database errors and final state"
+    },
+    {
+      "id": "duplicate-data-detection",
+      "failure": "Duplicates hidden by aggregate counts",
+      "probe": "Compare key multiplicities and documented uniqueness rules",
+      "evidence": "Duplicate groups and source keys"
+    },
+    {
+      "id": "orphan-record-detection",
+      "failure": "Orphan records persist after deletes/import",
+      "probe": "Run anti-join or equivalent integrity query and test lifecycle",
+      "evidence": "Orphan counts and examples"
+    },
+    {
+      "id": "database-migration-testing",
+      "failure": "Migration works only on empty database",
+      "probe": "Apply to representative previous schema and data; verify both versions and locks",
+      "evidence": "Migration log and reconciliation"
+    },
+    {
+      "id": "migration-rollback-testing",
+      "failure": "Rollback restores schema but loses data",
+      "probe": "Test recovery path on disposable snapshot including irreversible changes",
+      "evidence": "Restored schema/data comparison"
+    },
+    {
+      "id": "data-import-validation",
+      "failure": "Import drops or transforms rows silently",
+      "probe": "Reconcile by key, values, rejects and duplicates with independent source",
+      "evidence": "Per-key diff and totals"
+    },
+    {
+      "id": "data-export-validation",
+      "failure": "Export omits rows or alters precision",
+      "probe": "Compare export against source, reimport where appropriate; test escaping and encoding",
+      "evidence": "Row/value reconciliation"
+    },
+    {
+      "id": "legacy-data-reconciliation",
+      "failure": "Legacy migration preserves totals but swaps values",
+      "probe": "Compare keys, normalized fields, provenance and documented transforms",
+      "evidence": "Independent row-level diff"
+    },
+    {
+      "id": "database-index-audit",
+      "failure": "Index looks useful but is unused or costly",
+      "probe": "Use actual query plans and representative distributions; measure write overhead",
+      "evidence": "EXPLAIN and measurements"
+    },
+    {
+      "id": "large-dataset-testing",
+      "failure": "Small fixture hides scale-dependent failure",
+      "probe": "Use realistic synthetic volume, skew, nulls and contention; record environment and limits",
+      "evidence": "Dataset distribution and measured results"
+    }
+  ]
+}

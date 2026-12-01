@@ -4,18 +4,18 @@ Check which functions remain available during partial failures.
 
 Category: Reliability and recovery
 
-## Review
+## Consolidated implementation
 
-Retained in [Reliability and recovery testing](../workflows/reliability-chaos-testing/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Reliability and recovery testing](../workflows/reliability-chaos-testing/SKILL.md) · [Standards](../workflows/reliability-chaos-testing/references/standards.md) · [Scenario matrix](../workflows/reliability-chaos-testing/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Fallback returns misleading stale data.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Verify allowed degradation, freshness indication and restoration.
+
+Evidence: User-visible behavior and source freshness.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/reliability-chaos-testing.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/reliability-chaos-testing.md) · [Hardening results](../workflows/reliability-chaos-testing/RESULTS.md)

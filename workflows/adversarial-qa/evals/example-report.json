@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "adversarial-qa",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "exploratory-testing",
+      "status": "pass",
+      "clean": "exploratory-testing.clean",
+      "fault": "exploratory-testing.fault",
+      "target": "exploratory-testing.target",
+      "verify": "exploratory-testing.verify"
+    },
+    {
+      "id": "monkey-testing",
+      "status": "pass",
+      "clean": "monkey-testing.clean",
+      "fault": "monkey-testing.fault",
+      "target": "monkey-testing.target",
+      "verify": "monkey-testing.verify"
+    },
+    {
+      "id": "fuzz-testing",
+      "status": "pass",
+      "clean": "fuzz-testing.clean",
+      "fault": "fuzz-testing.fault",
+      "target": "fuzz-testing.target",
+      "verify": "fuzz-testing.verify"
+    },
+    {
+      "id": "property-based-testing",
+      "status": "pass",
+      "clean": "property-based-testing.clean",
+      "fault": "property-based-testing.fault",
+      "target": "property-based-testing.target",
+      "verify": "property-based-testing.verify"
+    },
+    {
+      "id": "mutation-testing",
+      "status": "pass",
+      "clean": "mutation-testing.clean",
+      "fault": "mutation-testing.fault",
+      "target": "mutation-testing.target",
+      "verify": "mutation-testing.verify"
+    },
+    {
+      "id": "differential-testing",
+      "status": "pass",
+      "clean": "differential-testing.clean",
+      "fault": "differential-testing.fault",
+      "target": "differential-testing.target",
+      "verify": "differential-testing.verify"
+    },
+    {
+      "id": "metamorphic-testing",
+      "status": "pass",
+      "clean": "metamorphic-testing.clean",
+      "fault": "metamorphic-testing.fault",
+      "target": "metamorphic-testing.target",
+      "verify": "metamorphic-testing.verify"
+    },
+    {
+      "id": "state-machine-testing",
+      "status": "pass",
+      "clean": "state-machine-testing.clean",
+      "fault": "state-machine-testing.fault",
+      "target": "state-machine-testing.target",
+      "verify": "state-machine-testing.verify"
+    },
+    {
+      "id": "adversarial-user-simulation",
+      "status": "pass",
+      "clean": "adversarial-user-simulation.clean",
+      "fault": "adversarial-user-simulation.fault",
+      "target": "adversarial-user-simulation.target",
+      "verify": "adversarial-user-simulation.verify"
+    },
+    {
+      "id": "combinatorial-testing",
+      "status": "pass",
+      "clean": "combinatorial-testing.clean",
+      "fault": "combinatorial-testing.fault",
+      "target": "combinatorial-testing.target",
+      "verify": "combinatorial-testing.verify"
+    }
+  ],
+  "findings": []
+}

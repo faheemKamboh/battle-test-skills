@@ -1,0 +1,165 @@
+{
+  "id": "plan-1",
+  "skill": "observability-audit",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "OTEL",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "SRE-MON",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "KNIGHT",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "AWS-INCIDENT",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "logging-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "Logs contain secrets or lack correlation",
+      "expected": "Redacted log sample and correlation",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "error-monitoring-verification",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "Expected exception never reaches monitoring",
+      "expected": "Event ID and timestamp",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "health-check-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "Health check says ready despite failed dependency",
+      "expected": "Health responses and dependency state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "alert-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "Alert configured but not delivered",
+      "expected": "Alert event and delivery record",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "metrics-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "Metric counts retries as successful operations",
+      "expected": "Metric query and independent counts",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "distributed-tracing-review",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "Trace breaks across asynchronous boundary",
+      "expected": "Trace IDs and missing spans",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "incident-response-simulation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "Incident runbook cannot be followed",
+      "expected": "Timeline and action gaps",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "silent-failure-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "Successful response hides data loss",
+      "expected": "Response and per-key reconciliation",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "slo-verification",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "SLO denominator or window is wrong",
+      "expected": "Formula, raw counts and result",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "operational-cost-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OTEL"
+      ],
+      "requirement": "Telemetry or infrastructure cost grows unbounded",
+      "expected": "Measured usage and assumptions",
+      "method": "synthetic fixture"
+    }
+  ]
+}

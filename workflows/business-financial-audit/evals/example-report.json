@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "business-financial-audit",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "business-invariant-testing",
+      "status": "pass",
+      "clean": "business-invariant-testing.clean",
+      "fault": "business-invariant-testing.fault",
+      "target": "business-invariant-testing.target",
+      "verify": "business-invariant-testing.verify"
+    },
+    {
+      "id": "financial-calculation-audit",
+      "status": "pass",
+      "clean": "financial-calculation-audit.clean",
+      "fault": "financial-calculation-audit.fault",
+      "target": "financial-calculation-audit.target",
+      "verify": "financial-calculation-audit.verify"
+    },
+    {
+      "id": "decimal-precision-testing",
+      "status": "pass",
+      "clean": "decimal-precision-testing.clean",
+      "fault": "decimal-precision-testing.fault",
+      "target": "decimal-precision-testing.target",
+      "verify": "decimal-precision-testing.verify"
+    },
+    {
+      "id": "ledger-reconciliation",
+      "status": "pass",
+      "clean": "ledger-reconciliation.clean",
+      "fault": "ledger-reconciliation.fault",
+      "target": "ledger-reconciliation.target",
+      "verify": "ledger-reconciliation.verify"
+    },
+    {
+      "id": "balance-integrity-testing",
+      "status": "pass",
+      "clean": "balance-integrity-testing.clean",
+      "fault": "balance-integrity-testing.fault",
+      "target": "balance-integrity-testing.target",
+      "verify": "balance-integrity-testing.verify"
+    },
+    {
+      "id": "payment-integrity-testing",
+      "status": "pass",
+      "clean": "payment-integrity-testing.clean",
+      "fault": "payment-integrity-testing.fault",
+      "target": "payment-integrity-testing.target",
+      "verify": "payment-integrity-testing.verify"
+    },
+    {
+      "id": "inventory-reconciliation",
+      "status": "pass",
+      "clean": "inventory-reconciliation.clean",
+      "fault": "inventory-reconciliation.fault",
+      "target": "inventory-reconciliation.target",
+      "verify": "inventory-reconciliation.verify"
+    },
+    {
+      "id": "business-rule-conflict-testing",
+      "status": "pass",
+      "clean": "business-rule-conflict-testing.clean",
+      "fault": "business-rule-conflict-testing.fault",
+      "target": "business-rule-conflict-testing.target",
+      "verify": "business-rule-conflict-testing.verify"
+    },
+    {
+      "id": "historical-data-integrity",
+      "status": "pass",
+      "clean": "historical-data-integrity.clean",
+      "fault": "historical-data-integrity.fault",
+      "target": "historical-data-integrity.target",
+      "verify": "historical-data-integrity.verify"
+    },
+    {
+      "id": "audit-trail-verification",
+      "status": "pass",
+      "clean": "audit-trail-verification.clean",
+      "fault": "audit-trail-verification.fault",
+      "target": "audit-trail-verification.target",
+      "verify": "audit-trail-verification.verify"
+    }
+  ],
+  "findings": []
+}

@@ -1,0 +1,72 @@
+{
+  "skill": "deployment-readiness",
+  "version": "2.0.0",
+  "sources": [
+    "SSDF",
+    "SLSA",
+    "SRE-LAUNCH",
+    "KNIGHT"
+  ],
+  "scenarios": [
+    {
+      "id": "ci-cd-audit",
+      "failure": "CI success omits required job",
+      "probe": "Inspect actual checks, dependencies and skipped conditions; verify required gates",
+      "evidence": "CI run IDs and job results"
+    },
+    {
+      "id": "deployment-verification",
+      "failure": "Wrong artifact is deployed",
+      "probe": "Compare source/build digest with observed runtime revision and smoke behavior",
+      "evidence": "Artifact provenance and deployment metadata"
+    },
+    {
+      "id": "environment-parity-testing",
+      "failure": "Staging lacks production-critical behavior",
+      "probe": "Compare supported versions, topology, flags and dependencies without exposing secrets",
+      "evidence": "Redacted parity matrix"
+    },
+    {
+      "id": "configuration-audit",
+      "failure": "Missing config silently uses unsafe default",
+      "probe": "Exercise absent/invalid config in sandbox and verify safe failure",
+      "evidence": "Config key policy and startup outcome"
+    },
+    {
+      "id": "container-security-audit",
+      "failure": "Container has excessive runtime privilege",
+      "probe": "Review image digest, user, capabilities, dependencies and mounted data in authorized environment",
+      "evidence": "Image and runtime configuration"
+    },
+    {
+      "id": "backup-verification",
+      "failure": "Backup exists but is incomplete",
+      "probe": "Check backup scope, integrity, retention and last successful capture",
+      "evidence": "Backup metadata and verification output"
+    },
+    {
+      "id": "restore-verification",
+      "failure": "Restore returns success with missing records",
+      "probe": "Restore into isolated target and reconcile keys, values and totals",
+      "evidence": "Restore logs and independent diff"
+    },
+    {
+      "id": "deployment-rollback-testing",
+      "failure": "Rollback incompatible with new schema",
+      "probe": "Exercise old/new versions against migration and test recovery path",
+      "evidence": "Rollback or forward recovery result"
+    },
+    {
+      "id": "zero-downtime-deployment-testing",
+      "failure": "Rollout creates unavailable interval",
+      "probe": "Measure bounded rolling deployment and requests; verify readiness and connection draining",
+      "evidence": "Availability time series and revision"
+    },
+    {
+      "id": "cold-start-testing",
+      "failure": "Cold start hits dependency or timeout limits",
+      "probe": "Measure startup and first request after actual cold conditions",
+      "evidence": "Startup timing and dependency state"
+    }
+  ]
+}

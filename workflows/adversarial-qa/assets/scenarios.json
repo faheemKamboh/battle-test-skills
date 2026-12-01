@@ -1,0 +1,71 @@
+{
+  "skill": "adversarial-qa",
+  "version": "2.0.0",
+  "sources": [
+    "NIST-VERIFY",
+    "NIST-COMB",
+    "CHAOS"
+  ],
+  "scenarios": [
+    {
+      "id": "exploratory-testing",
+      "failure": "Exploration repeats scripted happy paths",
+      "probe": "Explore unexplored transitions, cancellation and re-entry with bounded session notes",
+      "evidence": "Novel cases and state trace"
+    },
+    {
+      "id": "monkey-testing",
+      "failure": "Random action sequence corrupts state",
+      "probe": "Run seeded bounded sequences and check invariants after each action",
+      "evidence": "Seed, minimized sequence, state"
+    },
+    {
+      "id": "fuzz-testing",
+      "failure": "Malformed values crash or hang parser",
+      "probe": "Generate bounded structured and malformed inputs; capture exception and resource behavior",
+      "evidence": "Corpus, seed, minimized counterexample"
+    },
+    {
+      "id": "property-based-testing",
+      "failure": "Property holds vacuously",
+      "probe": "Show generator reaches valid and invalid boundaries and predicate rejects seeded defect",
+      "evidence": "Generator statistics and negative control"
+    },
+    {
+      "id": "mutation-testing",
+      "failure": "Mutation suite reports success despite survivors",
+      "probe": "Introduce targeted reversible mutants; distinguish equivalent mutants and review survivors",
+      "evidence": "Mutant report with denominator"
+    },
+    {
+      "id": "differential-testing",
+      "failure": "Old/new implementation agree because both wrong",
+      "probe": "Use independent oracle as well as differential comparison",
+      "evidence": "Reference outputs and discrepancies"
+    },
+    {
+      "id": "metamorphic-testing",
+      "failure": "Metamorphic relationship is unjustified",
+      "probe": "Derive a legitimate transformation and predicted relationship; challenge with counterexamples",
+      "evidence": "Property rationale and observed pair"
+    },
+    {
+      "id": "state-machine-testing",
+      "failure": "Forbidden state reachable through sequence",
+      "probe": "Model transition guards and exercise repeated, reordered and interrupted actions",
+      "evidence": "State trace and invariant"
+    },
+    {
+      "id": "adversarial-user-simulation",
+      "failure": "Abusive but authorized use bypasses business limits",
+      "probe": "Use synthetic user roles and bounded misuse sequences; inspect durable effects",
+      "evidence": "Role, sequence and actual state"
+    },
+    {
+      "id": "combinatorial-testing",
+      "failure": "Pairwise misses higher-order interaction",
+      "probe": "Select risk-based three-way or higher combinations where justified",
+      "evidence": "Combination coverage and reproduction"
+    }
+  ]
+}

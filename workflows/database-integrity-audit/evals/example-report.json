@@ -1,0 +1,131 @@
+{
+  "planId": "plan-1",
+  "skill": "database-integrity-audit",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "database-schema-audit",
+      "status": "pass",
+      "clean": "database-schema-audit.clean",
+      "fault": "database-schema-audit.fault",
+      "target": "database-schema-audit.target",
+      "verify": "database-schema-audit.verify"
+    },
+    {
+      "id": "database-constraint-testing",
+      "status": "pass",
+      "clean": "database-constraint-testing.clean",
+      "fault": "database-constraint-testing.fault",
+      "target": "database-constraint-testing.target",
+      "verify": "database-constraint-testing.verify"
+    },
+    {
+      "id": "referential-integrity-testing",
+      "status": "pass",
+      "clean": "referential-integrity-testing.clean",
+      "fault": "referential-integrity-testing.fault",
+      "target": "referential-integrity-testing.target",
+      "verify": "referential-integrity-testing.verify"
+    },
+    {
+      "id": "transaction-integrity-testing",
+      "status": "pass",
+      "clean": "transaction-integrity-testing.clean",
+      "fault": "transaction-integrity-testing.fault",
+      "target": "transaction-integrity-testing.target",
+      "verify": "transaction-integrity-testing.verify"
+    },
+    {
+      "id": "race-condition-testing",
+      "status": "pass",
+      "clean": "race-condition-testing.clean",
+      "fault": "race-condition-testing.fault",
+      "target": "race-condition-testing.target",
+      "verify": "race-condition-testing.verify"
+    },
+    {
+      "id": "deadlock-testing",
+      "status": "pass",
+      "clean": "deadlock-testing.clean",
+      "fault": "deadlock-testing.fault",
+      "target": "deadlock-testing.target",
+      "verify": "deadlock-testing.verify"
+    },
+    {
+      "id": "duplicate-data-detection",
+      "status": "pass",
+      "clean": "duplicate-data-detection.clean",
+      "fault": "duplicate-data-detection.fault",
+      "target": "duplicate-data-detection.target",
+      "verify": "duplicate-data-detection.verify"
+    },
+    {
+      "id": "orphan-record-detection",
+      "status": "pass",
+      "clean": "orphan-record-detection.clean",
+      "fault": "orphan-record-detection.fault",
+      "target": "orphan-record-detection.target",
+      "verify": "orphan-record-detection.verify"
+    },
+    {
+      "id": "database-migration-testing",
+      "status": "pass",
+      "clean": "database-migration-testing.clean",
+      "fault": "database-migration-testing.fault",
+      "target": "database-migration-testing.target",
+      "verify": "database-migration-testing.verify"
+    },
+    {
+      "id": "migration-rollback-testing",
+      "status": "pass",
+      "clean": "migration-rollback-testing.clean",
+      "fault": "migration-rollback-testing.fault",
+      "target": "migration-rollback-testing.target",
+      "verify": "migration-rollback-testing.verify"
+    },
+    {
+      "id": "data-import-validation",
+      "status": "pass",
+      "clean": "data-import-validation.clean",
+      "fault": "data-import-validation.fault",
+      "target": "data-import-validation.target",
+      "verify": "data-import-validation.verify"
+    },
+    {
+      "id": "data-export-validation",
+      "status": "pass",
+      "clean": "data-export-validation.clean",
+      "fault": "data-export-validation.fault",
+      "target": "data-export-validation.target",
+      "verify": "data-export-validation.verify"
+    },
+    {
+      "id": "legacy-data-reconciliation",
+      "status": "pass",
+      "clean": "legacy-data-reconciliation.clean",
+      "fault": "legacy-data-reconciliation.fault",
+      "target": "legacy-data-reconciliation.target",
+      "verify": "legacy-data-reconciliation.verify"
+    },
+    {
+      "id": "database-index-audit",
+      "status": "pass",
+      "clean": "database-index-audit.clean",
+      "fault": "database-index-audit.fault",
+      "target": "database-index-audit.target",
+      "verify": "database-index-audit.verify"
+    },
+    {
+      "id": "large-dataset-testing",
+      "status": "pass",
+      "clean": "large-dataset-testing.clean",
+      "fault": "large-dataset-testing.fault",
+      "target": "large-dataset-testing.target",
+      "verify": "large-dataset-testing.verify"
+    }
+  ],
+  "findings": []
+}

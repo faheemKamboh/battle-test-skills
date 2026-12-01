@@ -23,3 +23,7 @@ Next: run each workflow against a disposable app with seeded defects and clean c
 ## Local application lab
 
 [The local application lab](application-lab.md) was run with a clean and deliberately faulty order service. 28/30 expected outcomes matched; two browser checks were blocked. It is a separate application-level self-test, not an independent agent trial.
+
+## Evidence gate hardening
+
+[Version 2 hardening](hardening.md) adds 630 synthetic decision tests across all fifteen workflow registries. Earlier results remain unchanged; independent agent evaluation remains pending.

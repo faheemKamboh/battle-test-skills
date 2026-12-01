@@ -1,0 +1,91 @@
+{
+  "planId": "plan-1",
+  "skill": "reliability-chaos-testing",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "investigator": "investigator",
+  "results": [
+    {
+      "id": "chaos-engineering",
+      "status": "pass",
+      "clean": "chaos-engineering.clean",
+      "fault": "chaos-engineering.fault",
+      "target": "chaos-engineering.target",
+      "verify": "chaos-engineering.verify"
+    },
+    {
+      "id": "network-failure-testing",
+      "status": "pass",
+      "clean": "network-failure-testing.clean",
+      "fault": "network-failure-testing.fault",
+      "target": "network-failure-testing.target",
+      "verify": "network-failure-testing.verify"
+    },
+    {
+      "id": "database-outage-testing",
+      "status": "pass",
+      "clean": "database-outage-testing.clean",
+      "fault": "database-outage-testing.fault",
+      "target": "database-outage-testing.target",
+      "verify": "database-outage-testing.verify"
+    },
+    {
+      "id": "resource-exhaustion-testing",
+      "status": "pass",
+      "clean": "resource-exhaustion-testing.clean",
+      "fault": "resource-exhaustion-testing.fault",
+      "target": "resource-exhaustion-testing.target",
+      "verify": "resource-exhaustion-testing.verify"
+    },
+    {
+      "id": "service-crash-recovery",
+      "status": "pass",
+      "clean": "service-crash-recovery.clean",
+      "fault": "service-crash-recovery.fault",
+      "target": "service-crash-recovery.target",
+      "verify": "service-crash-recovery.verify"
+    },
+    {
+      "id": "dependency-outage-testing",
+      "status": "pass",
+      "clean": "dependency-outage-testing.clean",
+      "fault": "dependency-outage-testing.fault",
+      "target": "dependency-outage-testing.target",
+      "verify": "dependency-outage-testing.verify"
+    },
+    {
+      "id": "timeout-testing",
+      "status": "pass",
+      "clean": "timeout-testing.clean",
+      "fault": "timeout-testing.fault",
+      "target": "timeout-testing.target",
+      "verify": "timeout-testing.verify"
+    },
+    {
+      "id": "background-job-reliability",
+      "status": "pass",
+      "clean": "background-job-reliability.clean",
+      "fault": "background-job-reliability.fault",
+      "target": "background-job-reliability.target",
+      "verify": "background-job-reliability.verify"
+    },
+    {
+      "id": "graceful-degradation-testing",
+      "status": "pass",
+      "clean": "graceful-degradation-testing.clean",
+      "fault": "graceful-degradation-testing.fault",
+      "target": "graceful-degradation-testing.target",
+      "verify": "graceful-degradation-testing.verify"
+    },
+    {
+      "id": "disaster-recovery-testing",
+      "status": "pass",
+      "clean": "disaster-recovery-testing.clean",
+      "fault": "disaster-recovery-testing.fault",
+      "target": "disaster-recovery-testing.target",
+      "verify": "disaster-recovery-testing.verify"
+    }
+  ],
+  "findings": []
+}

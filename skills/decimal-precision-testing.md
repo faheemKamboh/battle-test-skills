@@ -4,18 +4,18 @@ Check currency precision and rounding rules.
 
 Category: Business and financial logic
 
-## Review
+## Consolidated implementation
 
-Retained in [Business and financial integrity](../workflows/business-financial-audit/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Business and financial integrity](../workflows/business-financial-audit/SKILL.md) · [Standards](../workflows/business-financial-audit/references/standards.md) · [Scenario matrix](../workflows/business-financial-audit/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Repeated rounding accumulates discrepancies.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Test fractional quantities, ties, negative adjustments and policy-defined rounding stage.
+
+Evidence: Exact expected and observed amounts.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/business-financial-audit.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/business-financial-audit.md) · [Hardening results](../workflows/business-financial-audit/RESULTS.md)

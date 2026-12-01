@@ -4,18 +4,18 @@ Trigger controlled conditions and check alert delivery.
 
 Category: Observability
 
-## Review
+## Consolidated implementation
 
-Retained in [Observability and operations review](../workflows/observability-audit/SKILL.md). This technique belongs in the consolidated review rather than a separate prompt.
+[Observability and operations review](../workflows/observability-audit/SKILL.md) · [Standards](../workflows/observability-audit/references/standards.md) · [Scenario matrix](../workflows/observability-audit/references/scenarios.md)
 
-## Implementation
+Failure to challenge: Alert configured but not delivered.
 
-Consolidated workflow drafted. No individual external implementation selected or executed.
+Defensive probe: Trigger synthetic threshold and confirm recipient, timing and recovery signal.
+
+Evidence: Alert event and delivery record.
 
 ## Evaluation
 
-Status: Not tested individually.
+Individual execution: not yet independently tested. The baseline scenario is included in the workflow's gate test fixture; this establishes only that the gate expects the record, not that the technique detects real defects.
 
-## Results
-
-[Group fixture evaluation](../evaluations/observability-audit.md) is available. It does not establish that this individual technique passed. Record actual runs using the [evaluation guide](../EVALUATION.md).
+[Initial evaluation](../evaluations/observability-audit.md) · [Hardening results](../workflows/observability-audit/RESULTS.md)

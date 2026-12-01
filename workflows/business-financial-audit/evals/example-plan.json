@@ -1,0 +1,165 @@
+{
+  "id": "plan-1",
+  "skill": "business-financial-audit",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "IAS2",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "IAS8",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "ISO29119",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "KNIGHT",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "business-invariant-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Invariant holds per operation but fails across sequence",
+      "expected": "Sequence and expected/actual state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "financial-calculation-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Shared calculation duplicates production error",
+      "expected": "Calculation breakdown and source rule",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "decimal-precision-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Repeated rounding accumulates discrepancies",
+      "expected": "Exact expected and observed amounts",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "ledger-reconciliation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Ledger totals match while entries misallocated",
+      "expected": "Per-entry and aggregate reconciliation",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "balance-integrity-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Balance changes after backdated edit",
+      "expected": "Independent period reconciliation",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "payment-integrity-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Duplicate or interrupted payment creates two effects",
+      "expected": "Payment IDs and ledger state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "inventory-reconciliation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Concurrent sale oversells or misstates stock",
+      "expected": "Per-lot movement and closing stock",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "business-rule-conflict-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Two approved rules conflict",
+      "expected": "Rule IDs and unresolved or approved resolution",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "historical-data-integrity",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Historical report changes after new policy",
+      "expected": "Versioned report and event history",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "audit-trail-verification",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "IAS2"
+      ],
+      "requirement": "Sensitive edit bypasses audit trail",
+      "expected": "Audit record and actual change",
+      "method": "synthetic fixture"
+    }
+  ]
+}

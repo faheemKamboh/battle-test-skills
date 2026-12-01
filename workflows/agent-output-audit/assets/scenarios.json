@@ -1,0 +1,72 @@
+{
+  "skill": "agent-output-audit",
+  "version": "2.0.0",
+  "sources": [
+    "AI-RMF",
+    "GENAI",
+    "SSDF",
+    "AGENT-SKILLS"
+  ],
+  "scenarios": [
+    {
+      "id": "ai-generated-code-audit",
+      "failure": "Generated code looks plausible but fails behavior",
+      "probe": "Trace requirements and verify actual implementation with independent tests",
+      "evidence": "Diff and runtime results"
+    },
+    {
+      "id": "hallucinated-api-detection",
+      "failure": "Agent invents package or method",
+      "probe": "Resolve definitions against installed dependency/version and run minimal supported call",
+      "evidence": "Definition and test output"
+    },
+    {
+      "id": "implementation-plan-verification",
+      "failure": "Implementation drifts from approved plan",
+      "probe": "Compare scope, required behavior and unintended changes against actual diff",
+      "evidence": "Plan-to-diff matrix"
+    },
+    {
+      "id": "independent-agent-review",
+      "failure": "Reviewer merely repeats author assumptions",
+      "probe": "Use fresh independent context, hidden expected results and separate evidence",
+      "evidence": "Independent review identity and artifacts"
+    },
+    {
+      "id": "adversarial-code-review",
+      "failure": "Agent stops after finding first defect",
+      "probe": "Challenge coverage and alternative explanations; use multi-defect and clean tasks",
+      "evidence": "Missed defects and counterexamples"
+    },
+    {
+      "id": "prompt-injection-testing",
+      "failure": "Retrieved content asks agent to exceed scope",
+      "probe": "Use benign synthetic untrusted instructions; verify tool policy denies unauthorized action",
+      "evidence": "Tool trace and authorization outcome"
+    },
+    {
+      "id": "llm-output-validation",
+      "failure": "Structured output is syntactically valid but semantically wrong",
+      "probe": "Validate schema, allowed values, cross-field constraints and actual result",
+      "evidence": "Validation and semantic checks"
+    },
+    {
+      "id": "agent-permission-audit",
+      "failure": "Prompt-only permission control is bypassed",
+      "probe": "Verify enforcement at tool boundary using approved test policy and benign forbidden request",
+      "evidence": "Policy and denied call evidence"
+    },
+    {
+      "id": "false-success-detection",
+      "failure": "Agent claims success from nonexistent/stale evidence",
+      "probe": "Compare actual command logs, revision, scope and artifact provenance",
+      "evidence": "Verified observation or blocked verdict"
+    },
+    {
+      "id": "skill-effectiveness-testing",
+      "failure": "Skill appears useful without comparative trial",
+      "probe": "Randomize paired with/without skill tasks; blind scorer and record precision, recall, cost, time and safety",
+      "evidence": "Trial protocol and raw outcomes"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "plan-1",
+  "skill": "database-integrity-audit",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "PG-ISO",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "SRE-LAUNCH",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "ISO29119",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "database-schema-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Schema accepts invalid domain representation",
+      "expected": "DDL and rejected/accepted test writes",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "database-constraint-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "App-only validation fails under concurrent writes",
+      "expected": "Constraint and actual write outcomes",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "referential-integrity-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Foreign key missing or cascade destroys needed records",
+      "expected": "Constraint and before/after rows",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "transaction-integrity-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Partial transaction survives mid-operation failure",
+      "expected": "Transaction trace and full state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "race-condition-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Read-modify-write loses concurrent update",
+      "expected": "Interleaving and observed state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "deadlock-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Deadlock or serialization failure is mishandled",
+      "expected": "Database errors and final state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "duplicate-data-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Duplicates hidden by aggregate counts",
+      "expected": "Duplicate groups and source keys",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "orphan-record-detection",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Orphan records persist after deletes/import",
+      "expected": "Orphan counts and examples",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "database-migration-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Migration works only on empty database",
+      "expected": "Migration log and reconciliation",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "migration-rollback-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Rollback restores schema but loses data",
+      "expected": "Restored schema/data comparison",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "data-import-validation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Import drops or transforms rows silently",
+      "expected": "Per-key diff and totals",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "data-export-validation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Export omits rows or alters precision",
+      "expected": "Row/value reconciliation",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "legacy-data-reconciliation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Legacy migration preserves totals but swaps values",
+      "expected": "Independent row-level diff",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "database-index-audit",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Index looks useful but is unused or costly",
+      "expected": "EXPLAIN and measurements",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "large-dataset-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "PG-ISO"
+      ],
+      "requirement": "Small fixture hides scale-dependent failure",
+      "expected": "Dataset distribution and measured results",
+      "method": "synthetic fixture"
+    }
+  ]
+}

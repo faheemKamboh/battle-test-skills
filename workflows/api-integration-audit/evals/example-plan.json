@@ -1,0 +1,165 @@
+{
+  "id": "plan-1",
+  "skill": "api-integration-audit",
+  "version": "2.0.0",
+  "revision": "revision-1",
+  "environment": "isolated-lab",
+  "target": "synthetic-app",
+  "approvedBy": "owner",
+  "scope": "test",
+  "dataPolicy": "synthetic only",
+  "limits": "bounded",
+  "cleanup": "restore snapshot",
+  "approvedAt": "2026-12-01T23:00:00Z",
+  "maxAgeHours": 24,
+  "sources": [
+    {
+      "id": "OPENAPI",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "HTTP",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "PROBLEM",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    },
+    {
+      "id": "OWASP-API",
+      "version": "fixture-version",
+      "locator": "fixture-locator",
+      "url": "https://example.invalid/reference",
+      "checkedAt": "2026-12-01T23:00:00Z",
+      "kind": "guidance",
+      "applicability": "synthetic only"
+    }
+  ],
+  "checks": [
+    {
+      "id": "api-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "Success response hides failed effect",
+      "expected": "Request/response and state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "api-contract-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "Provider schema passes while consumer breaks",
+      "expected": "Consumer/provider contract results",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "api-schema-validation",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "Null, extra or incorrectly typed field accepted",
+      "expected": "Schema version and failing case",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "api-version-compatibility",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "Breaking change affects older client",
+      "expected": "Compatibility matrix",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "api-error-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "Misleading status or leaked error details",
+      "expected": "Status, headers and body",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "webhook-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "Webhook duplicate or out-of-order arrival corrupts state",
+      "expected": "Event IDs and durable state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "third-party-integration-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "External dependency returns partial or malformed response",
+      "expected": "Sandbox trace and final outcome",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "retry-behavior-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "Retry storm amplifies failure",
+      "expected": "Attempt timestamps and count",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "idempotency-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "Same operation executes twice after ambiguous timeout",
+      "expected": "Key, responses and state",
+      "method": "synthetic fixture"
+    },
+    {
+      "id": "rate-limit-testing",
+      "disposition": "required",
+      "risk": "high",
+      "sourceIds": [
+        "OPENAPI"
+      ],
+      "requirement": "Quota limit inconsistent under concurrency",
+      "expected": "Request counts, status and recovery",
+      "method": "synthetic fixture"
+    }
+  ]
+}
